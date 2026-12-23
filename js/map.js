@@ -48,8 +48,8 @@
   const at = {
     zagreb: [15.98, 45.81, "Zagreb"], coast: [14.57, 45.27, "Kraljevica"], rijeka: [14.42, 45.32, "Rijeka"], rab: [14.76, 44.76, "Rab"], banija: [16.28, 45.33, "Banija"],
     budapest: [19.04, 47.5, "Budapest"], istanbul: [28.98, 41.02, "Istanbul"], aleppo: [37.16, 36.2, "Aleppo"], beirut: [35.5, 33.89, "Beirut"], rosh: [35.1, 33.09, "Rosh HaNikra"], atlit: [34.95, 32.69, "Atlit"], shaar: [35.11, 32.72, "Sha'ar HaAmakim"], haifa: [35.0, 32.8, "Haifa"], jerusalem: [35.21, 31.77, "Jerusalem"],
-    ger: [21.24, 51.98, "Góra Kalwaria"], lodz: [19.46, 51.76, "Łódź"], warsaw: [21.01, 52.23, "Warsaw"], ussr: [38.5, 54.2, "Somewhere in the USSR"],
-    helm: [31.8, 49.86, "Helmiaziv"], zolo: [32.04, 49.67, "Zolotonosha"],
+    ger: [21.24, 51.98, "Góra Kalwaria"], lodz: [19.46, 51.76, "Łódź"], warsaw: [21.01, 52.23, "Warsaw"],
+    helm: [31.8, 49.86, "Helmiaziv"], zapor: [35.14, 47.84, "Zaporizhzhia"], makey: [37.97, 48.05, "Makeyevka"], moscow: [37.62, 55.75, "Moscow"], vladimir: [40.41, 56.13, "Vladimir"], luki: [30.52, 56.34, "Velikiye Luki"], east: [45.5, 53.6, "Somewhere in the east →"], zolo: [32.04, 49.67, "Zolotonosha"],
     press: [17.11, 48.15, "Pressburg (Bratislava)"], bielsko: [19.05, 49.82, "Bielsko"], lwow: [24.03, 49.84, "Lwów"], tagil: [45.5, 56.2, "Nizhny Tagil, the Urals →"], siberia: [45.5, 55.4, "Siberia, far to the east →"],
   };
 
@@ -78,17 +78,25 @@
       { a: "ger", z: 4.5, w: "Before 1922", h: "The town of the father", t: "His father's family lived in Góra Kalwaria, Ger in Yiddish, from at least the 1850s.", s: "gk-1859 gk-1902" },
       { a: "lodz", z: 4.5, u: true, w: "1900", h: "The city of the mother", t: "His mother, Cyrla-Brucha Rambam, was born in Łódź.", s: "pot-cyrla" },
       { a: "warsaw", z: 4.5, w: "28 May 1922", h: "Born in Warsaw", t: "The family lived at Nowolipki 49, apartment 15.", s: "grave-menahem pot-symcha" },
-      { a: "ussr", z: 27, u: true, w: "Around 1939", h: "East", t: "The family remembers that he left before the war, to study. A card in New York says that he fled on “11/3/39”, most likely 3 November 1939. He served in the Red Army as a translator. We don't know in which towns he lived, so this pin is only a guess.", s: "family card-back" },
-      { a: "tagil", z: 34, u: true, w: "1946", h: "A street in the Urals", t: "He is living at Telman Street 43 in Nizhny Tagil, and looking for relatives in America. The town lies farther east than this map reaches.", s: "card-back" },
-      { a: "warsaw", z: 27, u: true, w: "1959 or 1960", h: "Through Warsaw again", t: "The family remembers that he came to Israel from Warsaw.", s: "family" },
-      { a: "jerusalem", z: 28, u: true, w: "1990", h: "Jerusalem", t: "On 12 December 1990 he fills in fifteen Pages of Testimony at Yad Vashem.", s: "pot-symcha" },
-      { a: "haifa", z: 3, u: true, w: "2015", h: "Haifa", t: "He died in Haifa on 29 June 2015, aged 93.", s: "grave-menahem" },
+      { a: "makey", z: 24, u: true, w: "1939–1941", h: "East", t: "On 3 November 1939, two months into the German occupation, he escapes to the USSR. He works as a labourer and an electrician, studies at a mining workers' school in Makeyevka, and in October 1941 is drafted into the Soviet army.", s: "bio-menahem card-back" },
+      { a: "tagil", z: 34, u: true, w: "1943–1946", h: "The Urals", t: "From August 1943 he teaches physics and chemistry in the Urals. He serves again from December 1944 to October 1945, this time in the Polish army. In 1946 a card gives his address as Telman Street 43 in Nizhny Tagil, farther east than this map reaches.", s: "bio-menahem card-back" },
+      { a: "vladimir", z: 16, w: "About 1947", h: "Vladimir and Moscow", t: "He teaches physics in Vladimir and takes a master's degree in Moscow. On 4 December 1948 he marries Riva. We don't know in which town.", s: "bio-menahem family" },
+      { a: "luki", z: 17, w: "By 1954", h: "Velikiye Luki", t: "He lectures in physics and astronomy. In January 1957 he becomes a doctor, with a thesis called “The Concept of Force in Physics”.", s: "bio-menahem" },
+      { a: "warsaw", z: 14, w: "August 1957", h: "Back in Warsaw", t: "He returns with Riva and their family, and works at the university's Physics Institute.", s: "bio-menahem family" },
+      { a: "jerusalem", z: 28, u: true, w: "December 1959", h: "Jerusalem", t: "They leave for Israel. In January 1960 he starts at the Hebrew University. In 1990 he fills in fifteen pages for his relatives at Yad Vashem.", s: "bio-menahem family pot-symcha" },
+      { a: "haifa", z: 3, w: "2015", h: "Haifa", t: "He died in Haifa on 29 June 2015, aged 93.", s: "grave-menahem" },
     ] },
     riva: { b: "shtafinsky", name: "Riva, 1926–2026", steps: [
       { a: "helm", z: 3, w: "1925", h: "The father's side", t: "David Shtafinsky was living in Helmiaziv when he married Khana, who lived in Zolotonosha.", s: "rec-1925" },
       { a: "zolo", z: 3, w: "22 November 1926", h: "Born in Zolotonosha", t: "Her father's family had been in the town since at least 1835.", s: "gravez-riva rec-1835" },
-      { a: "ussr", z: 20, u: true, w: "1941–1948", h: "The missing years", t: "How Riva survived the war is not known. She became a teacher, and on 4 December 1948 she married Menahem somewhere in the USSR. This pin is only a guess.", s: "family" },
-      { a: "haifa", z: 30, u: true, w: "Later", h: "To Haifa", t: "The family has not yet written down how she got here. She died in Haifa in October 2026, and shares a stone with Menahem.", s: "gravez-riva" },
+      { a: "zapor", z: 9, w: "About 1928", h: "A furnace in Zaporizhzhia", t: "Riva is two or three when the family moves here. Her father works at a factory furnace. Her uncle Zinoviy lives in the city too.", s: "family yv-zinoviy" },
+      { a: "east", z: 26, u: true, w: "1941", h: "The factory moves", t: "Before the Germans arrive, the factory and all its workers are sent east. We don't know which factory it was, or where it went, so this pin is only a guess.", s: "family" },
+      { a: "moscow", z: 20, u: true, w: "After school", h: "Moscow", t: "She studies at a pedagogical institute and becomes a mathematics teacher.", s: "family" },
+      { a: "vladimir", z: 9, w: "Years not known", h: "Vladimir", t: "The family lived here, probably in a house of their own. Riva's parents are buried here. On 4 December 1948 she married Menahem, who had been teaching in Vladimir. We don't know if the wedding was here.", s: "family toldot-david toldot-khana bio-menahem" },
+      { a: "luki", z: 16, w: "1950s", h: "Velikiye Luki", t: "Riva and Menahem both teach here, and her parents live with them.", s: "family" },
+      { a: "warsaw", z: 14, w: "August 1957", h: "Warsaw", t: "They move to Menahem's city. Their daughter Tsila is born here.", s: "family bio-menahem" },
+      { a: "jerusalem", z: 28, u: true, w: "December 1959", h: "Jerusalem", t: "They come to Israel and settle in Jerusalem.", s: "family" },
+      { a: "haifa", z: 3, w: "2026", h: "Haifa", t: "She died in Haifa in October 2026, and shares a stone with Menahem.", s: "gravez-riva" },
     ] },
     rabbi: { b: "deutsch", name: "Rabbi Steiner, 1865–1940s", steps: [
       { a: "press", z: 7, w: "1865", h: "Born in Pressburg", t: "Today the city is called Bratislava.", s: "wiki-steiner-pl" },
@@ -128,7 +136,7 @@
   }
 
   /* give each label a free spot beside its pin; hide the ones with no room */
-  const LEFT = ["tagil", "atlit", "rab", "lodz", "siberia", "helm"];
+  const LEFT = ["luki", "moscow", "tagil", "atlit", "rab", "lodz", "siberia", "helm"];
   function placeLabels(c) {
     const W = box.clientWidth, H = box.clientHeight, k = c.w / W, taken = [];
     const all = [...pins.querySelectorAll(".pin")].map((g) => ({ g, t: g.querySelector("text"), x: (g.dataset.x - c.x) / k + W / 2, y: (g.dataset.y - c.y) / k + H / 2 }));

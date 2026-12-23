@@ -33,9 +33,11 @@
     { on: "esther", y: 1943, t: "Eleven children leave Zagreb. Sixteen days later they are in Palestine.", s: "lebl", l: "esther.html" },
     { on: "zeev", y: 1943, t: "Zdenko leaves the Rab camp and joins the partisans, five days before he turns 21.", s: "romano zbl-zdenko", l: "zeev.html" },
     { on: "menahem", y: 1942, t: "Menahem's parents and sister are taken from the Warsaw Ghetto. He is in the USSR.", s: "pot-symcha pot-cyrla pot-miriam family", l: "menahem.html" },
+    { on: "riva", y: 1941, t: "Riva's father works at a factory in Zaporizhzhia. Before the Germans arrive it is moved east with all its workers, and the family goes too.", s: "family", l: "riva.html" },
     { on: "riva", y: 1948, t: "Riva and Menahem, two teachers, get married on 4 December, somewhere in the USSR.", s: "family", l: "riva.html" },
     { on: "zeev", y: 1948, t: "On 20 December the Radnik reaches Haifa. Zeev and his mother are on board, and so are Esther's parents and brother.", s: "ship-kronfeld ship-deutsch", l: "zeev.html#ship" },
     { on: "zeev", y: 1971, t: "The Kronfelds become the Nirs. It is official: it is in the gazette.", s: "gazette-1971", l: "zeev.html" },
+    { on: "menahem", y: 1960, t: "Menahem starts work as a physicist at the Hebrew University in Jerusalem.", s: "bio-menahem", l: "menahem.html#physics" },
     { on: "menahem", y: 1990, t: "In one day Menahem writes fifteen pages, one for each relative he could name.", s: "pot-symcha", l: "menahem.html" },
   ];
 
