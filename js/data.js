@@ -255,7 +255,7 @@
   const ARCH = "State Archive of Cherkasy Oblast, ";
   const records = {
     r1990: {
-      year: "1990", b: "szymchowicz", tall: true, src: "pictures/1990-page-for-symcha", title: "A son writes down his father",
+      year: "1990", b: "szymchowicz", tall: true, src: "pictures/1990-page-for-symcha", size: [1300, 1677], title: "A son writes down his father",
       ref: "Yad Vashem, Page of Testimony, item 1935041. We hid Menahem's home address", url: YV + "1935041", link: "See it at Yad Vashem",
       text: "On 12 December 1990 Menahem filled in fifteen pages like this one. This is the page for his father.",
       spots: [
@@ -272,7 +272,7 @@
       ],
     },
     r1946: {
-      year: "1946", b: "szymchowicz", tall: true, src: "pictures/1946-card-back", title: "Menahem looks for his family",
+      year: "1946", b: "szymchowicz", tall: true, src: "pictures/1946-card-back", size: [1300, 1934], title: "Menahem looks for his family",
       ref: "Arolsen Archives, DocID 132004219, filed under Yad Vashem Archives", url: "https://collections.arolsen-archives.org/en/document/132004219", link: "See it at the Arolsen Archives",
       text: "The back of a card from an office in New York that helped people find lost relatives. It is the only paper found so far that says where Menahem was in those years.",
       spots: [
@@ -285,7 +285,7 @@
       ],
     },
     r1945: {
-      year: "1945", b: "szymchowicz", tall: true, src: "pictures/1945-card-front", title: "Anna looks for her sister",
+      year: "1945", b: "szymchowicz", tall: true, src: "pictures/1945-card-front", size: [1310, 1947], title: "Anna looks for her sister",
       ref: "Arolsen Archives, DocID 132004218, filed under Yad Vashem Archives", url: "https://collections.arolsen-archives.org/en/document/132004218", link: "See it at the Arolsen Archives",
       text: "The front of the same card. The war is not over yet, and Anna Dobrish in New York is asking about her family in Warsaw.",
       spots: [
@@ -298,7 +298,7 @@
       ],
     },
     r1925: {
-      year: "1925", img: "1925-marriage-david-khana", title: "David and Khana get married",
+      year: "1925", img: "1925-marriage-david-khana", size: [888, 892], title: "David and Khana get married",
       ref: ARCH + "Р-5899-2-6, act 135", url: COMMONS_1925,
       text: "Riva's parents, 2 September 1925. This is the page that opened the whole Zolotonosha branch: it names both of their fathers.",
       spots: [
@@ -316,7 +316,7 @@
       ],
     },
     r1917: {
-      year: "1917", img: "1917-census-nison-household", title: "Everyone at the Soltanovs'",
+      year: "1917", img: "1917-census-nison-household", size: [970, 906], title: "Everyone at the Soltanovs'",
       ref: ARCH + "476-2-155, scan pages 141–142",
       text: "The 1917 town census went from door to door. At the Soltanovs' it found nine people. Khana, who would marry David eight years later, is number six.",
       spots: [
@@ -331,42 +331,42 @@
       ],
     },
     r1917f: {
-      year: "1917", img: "1917-census-nison-front", title: "The Soltanovs' flat",
+      year: "1917", img: "1917-census-nison-front", size: [1090, 855], title: "The Soltanovs' flat",
       ref: ARCH + "476-2-155, scan pages 141–142",
       text: "The other side of the card describes the flat itself: Shepelevka, flat no. 2, four rooms counting the kitchen, heated by stoves: one for cooking and one tiled “Dutch” stove.",
     },
     r1906: {
-      year: "1906", img: "1906-marriage-dveira", title: "Dveira's wedding",
+      year: "1906", img: "1906-marriage-dveira", size: [566, 560], title: "Dveira's wedding",
       ref: ARCH + "931-1-1214, scan pages 107–108, no. 12",
       text: "Dveira, daughter of Beniamin-Leib Shtafinsky, about 24, marries Shmul-Leiba Kanevsky on 24 March 1906. She was almost certainly David's older sister.",
     },
     r1894: {
-      year: "1894", img: "1894-marriage-meer-aizik", title: "A second wedding at about seventy",
+      year: "1894", img: "1894-marriage-meer-aizik", size: [1020, 670], title: "A second wedding at about seventy",
       ref: ARCH + "931-1-1136, scan page 8",
       text: "Meer-Aizik, once a nine-year-old boy in the 1835 census, marries again on 10 March 1894. The left-hand columns give the couple's ages: 70 and 52. The entry calls them widower and widow.",
     },
     r1892: {
-      year: "1892", img: "1892-death-brokha", title: "Brokha, daughter of Evel",
+      year: "1892", img: "1892-death-brokha", size: [1130, 272], title: "Brokha, daughter of Evel",
       ref: ARCH + "931-1-1112, scan page 9",
       text: "The second entry, no. 12: Brokha Stafinskaya, 60, died 7 April 1892. The cause, as far as we can read it, is “old age”. The right-hand page repeats every entry in Hebrew letters.",
     },
     r1889: {
-      year: "1889", img: "1889-birth-sura", title: "A birth in Lipovskoye",
+      year: "1889", img: "1889-birth-sura", size: [1025, 595], title: "A birth in Lipovskoye",
       ref: ARCH + "931-1-1082, scan page 153, girl no. 82",
       text: "Sura is born on 12 September 1889. Her father is written as “Biniamin-Leiba, son of Yankel, Shtafinsky”, her mother as “Kreinya, daughter of Itsko-Duvid”. One small entry gives us four names in the tree.",
     },
     r1858: {
-      year: "1858", img: "1858-census-yankel", title: "A one-year-old named Biniomin-Leib",
+      year: "1858", img: "1858-census-yankel", size: [1145, 534], title: "A one-year-old named Biniomin-Leib",
       ref: ARCH + "402-1-10, scan pages 173–176, family 101",
       text: "The census of 30 May 1858, men on the left and women on the right. Yankel is 29, his wife 23, and their son Biniomin-Leib is one. That baby is Riva's grandfather.",
     },
     r1850: {
-      year: "1850", img: "1850-census-evel", title: "“Died in 1846”",
+      year: "1850", img: "1850-census-evel", size: [1095, 328], title: "“Died in 1846”",
       ref: ARCH + "402-1-4, scan page 105, family 92",
       text: "Evel's line in the 1850 census: aged 37 last time, died in 1846. Below him are his three sons, Iosko-Iona, Meer-Aizik and Yankel, now 31, 24 and 21. The name “Meishin” after Evel's gives us his father.",
     },
     r1835: {
-      year: "1835", img: "1835-census-evel", title: "The oldest page",
+      year: "1835", img: "1835-census-evel", size: [1050, 463], title: "The oldest page",
       ref: ARCH + "402-2-12, scan page 44, family 96",
       text: "26 April 1835, family no. 96: Evel Shtofinsky, 37, and his wife Sura, 36. Their sons are 16, 9 and 6, and little Brokha is 3. Yankel, the six-year-old, is Riva's great-grandfather.",
     },

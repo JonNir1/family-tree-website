@@ -265,7 +265,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .record .ref { font-size: 0.93rem; color: var(--soft); }
 @media (min-width: 60rem) { .record { grid-template-columns: 19rem minmax(0, 1fr); } .record.spots { grid-template-columns: 22rem minmax(0, 1fr); } }
 .scan { position: relative; align-self: start; }
-.scan img { width: 100%; border-radius: 0.6rem; border: 1px solid var(--line); }
+.scan img { width: 100%; height: auto; border-radius: 0.6rem; border: 1px solid var(--line); }
 .scan button.spot { position: absolute; border: 2.5px solid var(--branch); background: color-mix(in srgb, var(--branch) 8%, transparent); border-radius: 0.5rem; padding: 0; transition: background 0.15s; }
 .scan button.spot:hover, .scan button.spot.on { background: color-mix(in srgb, var(--branch) 26%, transparent); }
 .record.tall .scan { max-width: 40rem; }
