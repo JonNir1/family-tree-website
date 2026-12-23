@@ -115,7 +115,7 @@
     canvas.querySelectorAll(".node").forEach((n) => n.classList.toggle("kin", kin.has(n.dataset.id)));
     canvas.querySelectorAll(".edge").forEach((e) => e.classList.toggle("kin", e.dataset.ids.split(" ").every((i) => kin.has(i))));
     card.dataset.b = p.b;
-    card.innerHTML = `<button class="x" aria-label="Close">✕</button><h2>${p.name}</h2>
+    card.innerHTML = `<button class="x" aria-label="Close">✕</button>${p.pic ? `<figure class="face"><img src="assets/pictures/${p.pic}.jpg" alt="Portrait of ${F.esc(p.name)}"><figcaption><a href="sources.html#pictures">Picture credit</a></figcaption></figure>` : ""}<h2>${p.name}</h2>
       ${p.alt ? `<p class="alt">${p.alt}</p>` : ""}${p.dates ? `<p class="dates">${p.dates}</p>` : ""}
       ${p.sure === false ? `<p><span class="sure">Link is likely, not proven</span></p>` : ""}
       <p>${p.text}</p>

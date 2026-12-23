@@ -171,6 +171,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .shot a { display: block; }
 .shot img { width: 100%; border-radius: 0.7rem; border: 1px solid var(--line); }
 .shot figcaption { font-size: 0.95rem; color: var(--soft); margin-top: 0.5rem; }
+.shot img { height: auto; }
+.shot figcaption small { display: block; font-size: 0.82rem; margin-top: 0.2rem; }
+.shot figcaption a { display: inline; color: inherit; }
+.shot.small { max-width: 19rem; }
+.shot.medium { max-width: 27rem; }
+.shot.pair > div { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
 .next { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; align-items: center; justify-content: space-between; padding-block: 2.5rem; }
 
 /* ---- tree ---- */
@@ -206,6 +212,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .dimmed .edge:not(.kin) { opacity: 0.13; }
 .card { position: absolute; top: 1rem; right: 1rem; width: min(22rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); overflow: auto; background: var(--paper); border-radius: 1.2rem; box-shadow: 0 10px 40px rgb(21 40 58 / 0.24); padding: 1.3rem 1.4rem 1.4rem; z-index: 10; }
 .card h2 { font-size: 1.7rem; padding-right: 2.2rem; color: var(--branch); }
+.card .face { margin: 0 0 0.9rem; width: 8rem; }
+.card .face img { width: 100%; border-radius: 0.7rem; display: block; }
+.card .face figcaption { font-size: 0.8rem; margin-top: 0.25rem; }
+.card .face a { color: var(--soft); }
 .card .alt { color: var(--soft); margin: 0.3rem 0 0; }
 .card .dates { font-weight: 500; margin: 0.35rem 0 0.8rem; }
 .card .x { position: absolute; top: 0.9rem; right: 0.9rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 0; background: var(--mist); font-size: 1.1rem; }
@@ -255,8 +265,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 @media (min-width: 60rem) { .record { grid-template-columns: 19rem minmax(0, 1fr); } .record.spots { grid-template-columns: 22rem minmax(0, 1fr); } }
 .scan { position: relative; align-self: start; }
 .scan img { width: 100%; border-radius: 0.6rem; border: 1px solid var(--line); }
-.scan button.spot { position: absolute; border: 2.5px solid var(--branch); background: rgb(20 117 90 / 0.08); border-radius: 0.5rem; padding: 0; transition: background 0.15s; }
-.scan button.spot:hover, .scan button.spot.on { background: rgb(20 117 90 / 0.26); }
+.scan button.spot { position: absolute; border: 2.5px solid var(--branch); background: color-mix(in srgb, var(--branch) 8%, transparent); border-radius: 0.5rem; padding: 0; transition: background 0.15s; }
+.scan button.spot:hover, .scan button.spot.on { background: color-mix(in srgb, var(--branch) 26%, transparent); }
+.record.tall .scan { max-width: 40rem; }
 .scan button.spot.on { box-shadow: 0 0 0 3px var(--ink); }
 .decode { background: var(--tint); border-radius: 1rem; padding: 1rem 1.2rem; min-height: 8.5rem; margin-top: 1rem; }
 .decode b { font: 700 1.25rem/1.25 var(--display); display: block; margin-bottom: 0.35rem; }
@@ -283,6 +294,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .srcs li { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) auto; gap: 0.2rem 0.8rem; padding: 0.75rem 0; border-top: 1px solid var(--line); align-items: baseline; }
 .srcs li:target { background: #fff3c9; }
 .srcs .n { font-weight: 500; color: var(--sea); }
+.credits { list-style: none; padding: 0; margin: 1rem 0 0; }
+.credits li { padding: 0.7rem 0; border-top: 1px solid var(--line); display: grid; gap: 0.1rem 2rem; }
+@media (min-width: 48rem) { .credits li { grid-template-columns: 18rem 1fr; } }
+.credits b { font-weight: 500; }
 .srcs .kind { font-size: 0.9rem; color: var(--soft); }
 .srcs small { display: block; color: var(--soft); font-size: 0.93rem; }
 .legend { display: grid; gap: 1.4rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); margin: 2rem 0 0; }

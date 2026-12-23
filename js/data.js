@@ -42,7 +42,7 @@
     "yv-ruza-1945": { group: "Zagreb and Sisak", kind: "record", title: "Yad Vashem: Ruža Kronfeld, survivors who returned to Zagreb, 1945", url: YV + "6317717" },
     "gravez-roza": { group: "Zagreb and Sisak", kind: "record", title: "Gravez: Roza Kronfeld, Haifa", url: "https://gravez.me/en/deceased/D8684832-A02E-4C64-B656-85768A8F1B21", note: "We follow the Hebrew date on the page, 28 Tishri 5728, which is 1 November 1967. The date printed beside it, 1 January 1988, does not match." },
     "yv-richard": { group: "Zagreb and Sisak", kind: "record", title: "Yad Vashem: Richard, survivors who returned to Zagreb, 1945", url: YV + "6317715" },
-    "centropa-1936": { group: "Zagreb and Sisak", kind: "record", title: "Centropa: a class party in Zagreb, 1936", url: "https://www.centropa.org/de/photo/vladimir-baum-waehrend-einer-feier-mit-seinen-klassenkameraden", note: "In German. The caption names the boys. The photograph belongs to Centropa, so we link to it instead of copying it." },
+    "centropa-1936": { group: "Zagreb and Sisak", kind: "record", title: "Centropa: a class party in Zagreb, 1936", url: "https://www.centropa.org/de/photo/vladimir-baum-waehrend-einer-feier-mit-seinen-klassenkameraden", note: "In German. The caption names the boys." },
     "list-1945": { group: "Zagreb and Sisak", kind: "record", title: "Survivors in Zagreb, 1945: a transcription of the list", url: "http://elmundosefarad.wikidot.com/zagreb-preziveli", note: "In Croatian. Lists “Ing. Rikard” Kronfeld, born 1912." },
     "yv-stefa-1943": { group: "Zagreb and Sisak", kind: "record", title: "Yad Vashem: Stefa Granski on the Kraljevica camp list", url: YV + "12411562" },
     "yv-stefa-1945": { group: "Zagreb and Sisak", kind: "record", title: "Yad Vashem: Stefa Granski, survivors who returned to Zagreb, 1945", url: YV + "6317630" },
@@ -134,7 +134,7 @@
     shmuel: { b: "kronfeld", x: 5, y: 2, sure: false, name: "Shmuel Schönberg", dates: "", text: "Zeev's other grandfather, if the Roza Kronfeld buried in Haifa is Ruža. Her gravestone names her father as Shmuel.", src: ["gravez-roza"] },
     ruzasister: { b: "kronfeld", x: 6.9, y: 3, name: "Ruža's sister", dates: "", text: "About twenty years older than Ruža, and the mother of Stefa. Nobody remembers her name.", src: ["family"] },
     stefa: { b: "kronfeld", x: 6.4, y: 4, name: "Stefa Granski", alt: "née Kauders · Teta Stefie", dates: "b. 1892", text: "Ruža's niece, though nearly her age. Held at Kraljevica with her son, back in Zagreb in 1945, and later in Haifa, where she filled in pages for her husband in 1955 and again in 1975.", src: ["family", "yv-stefa-1943", "yv-stefa-1945", "yv-mavro"] },
-    mavro: { b: "kronfeld", x: 7.4, y: 4, name: "Mavro Granski", alt: "born Grünberger", dates: "1885 – 1941", text: "A merchant in Zagreb, born in Koprivnica. Murdered at Jasenovac. Stefa gave his photograph to Yad Vashem.", src: ["yv-mavro"] },
+    mavro: { b: "kronfeld", x: 7.4, y: 4, name: "Mavro Granski", pic: "mavro-granski", alt: "born Grünberger", dates: "1885 – 1941", text: "A merchant in Zagreb, born in Koprivnica. Murdered at Jasenovac. Stefa gave his photograph to Yad Vashem.", src: ["yv-mavro"] },
     vlado: { b: "kronfeld", x: 7, y: 5, name: "Vlado Granski", dates: "1924 – 1990", text: "Son of Zeev's cousin Stefa. He was in the same camps as Zeev and joined the partisans on the same day. He is buried in Haifa.", also: [["Brother-in-law", "felixd"]], src: ["romano", "yv-vlado-1945", "gravez-vlado", "family"] },
     gerti: { b: "kronfeld", x: 8, y: 5, name: "Gerti Granski", alt: "Miriam, née Balog", dates: "1928 – 2009", text: "Vlado's wife. Her sister Olga married Felix, the brother of Esther, so the two families are tied twice.", also: [["Sister", "olgaf"]], src: ["family", "gravez-vlado"] },
     naomi: { b: "kronfeld", x: 7, y: 6, name: "Naomi Jacobson", alt: "née Granski", dates: "d. c. 2018", text: "Daughter of Vlado and Gerti.", src: ["family"] },
@@ -144,7 +144,7 @@
     /* ---- Deutsch ---- */
     julio: { b: "deutsch", x: 9.9, y: 3, name: "Julio Deutsch", alt: "Julije", dates: "c. 1866 – 1935", text: "Esther's grandfather. Builder and timber merchant in Zagreb, founder of the firm that carried his name, and a member of the Orthodox community.", src: ["zbl-slavko", "zbl-samuel", "mirogoj"] },
     laura: { b: "deutsch", x: 10.9, y: 3, name: "Laura née Freund", dates: "c. 1877 – 1952", text: "Esther's grandmother. Arrested in August 1942, when her son Samuel intervened. She is buried with Julio at Mirogoj, Zagreb.", src: ["zbl-samuel", "mirogoj"] },
-    markus: { b: "deutsch", x: 12.4, y: 3, name: "Rabbi Dr Markus Steiner", alt: "מרכוס שטיינר", dates: "1865 – 1940s", text: "Esther's grandfather. Born in Pressburg, now Bratislava. Chief rabbi of Bielsko from 1896 until the war. He fled to Lwów and was deported to Siberia, where he died between 1940 and 1945. A former pupil wrote that he died in Lwów.", src: ["wiki-steiner-pl", "wiki-steiner-he", "yv-steiner-1", "yv-steiner-2"] },
+    markus: { b: "deutsch", x: 12.4, y: 3, name: "Rabbi Dr Markus Steiner", pic: "rabbi-steiner", alt: "מרכוס שטיינר", dates: "1865 – 1940s", text: "Esther's grandfather. Born in Pressburg, now Bratislava. Chief rabbi of Bielsko from 1896 until the war. He fled to Lwów and was deported to Siberia, where he died between 1940 and 1945. A former pupil wrote that he died in Lwów.", src: ["wiki-steiner-pl", "wiki-steiner-he", "yv-steiner-1", "yv-steiner-2"] },
     bertha: { b: "deutsch", x: 13.4, y: 3, name: "Bertha née Brody", dates: "", text: "Esther's grandmother. She and the rabbi had five children.", src: ["wiki-steiner-pl"] },
     samuel: { b: "deutsch", x: 9.4, y: 4, name: "Dr Samuel Deutsch", alt: "Šmule", dates: "1905 – 1974", text: "Esther's uncle. Physician and a leading figure in Zagreb's Maccabi sports club. Joined the partisans in 1944.", src: ["zbl-samuel"] },
     slavko: { b: "deutsch", x: 10.4, y: 4, name: "Slavko Deutsch", dates: "1908 – 1980", text: "Esther's uncle. Ran the building-materials firm with Šandor. In 1945 both were sentenced to 20 years for working with the Ustaša authorities, then released to advise their own former firm. He moved to Israel in 1949.", src: ["zbl-slavko"] },
@@ -254,6 +254,49 @@
 
   const ARCH = "State Archive of Cherkasy Oblast, ";
   const records = {
+    r1990: {
+      year: "1990", b: "szymchowicz", tall: true, src: "pictures/1990-page-for-symcha", title: "A son writes down his father",
+      ref: "Yad Vashem, Page of Testimony, item 1935041. We hid Menahem's home address", url: YV + "1935041", link: "See it at Yad Vashem",
+      text: "On 12 December 1990 Menahem filled in fifteen pages like this one. This is the page for his father.",
+      spots: [
+        [29, 15.6, 61, 5.4, "Szymchowicz", "The surname, in Polish and in Hebrew letters."],
+        [29, 21.2, 61, 5, "Symcha", "The first name."],
+        [29, 32, 61, 4.7, "March 1902", "The date of birth. The register in Góra Kalwaria says 7 March."],
+        [29, 36.9, 61, 4.9, "Góra Kalwaria, Poland", "The birthplace. In Hebrew he uses the Jewish name of the town, Gur."],
+        [29, 42, 61, 5, "Fajga and Mendel", "The parents: mother on the right, father on the left. The registers call the father Abram-Szmul."],
+        [29, 47.2, 61, 5, "Cyrel-Braha, merchant", "His wife's name, and his occupation."],
+        [29, 52.4, 61, 5, "Nowolipki 49, apartment 15", "The family's address in Warsaw. The same house is on the New York card."],
+        [29, 62.6, 61, 4.8, "October 1942", "How he died: taken to the Umschlagplatz in a round-up."],
+        [8, 68.5, 80, 3.2, "“His firstborn son”", "Who is writing: Dr Menahem Simhoni, and how he is related."],
+        [8, 80.8, 80, 3.5, "Jerusalem, 12.12.1990", "The place, the date and his signature."],
+      ],
+    },
+    r1946: {
+      year: "1946", b: "szymchowicz", tall: true, src: "pictures/1946-card-back", title: "Menahem looks for his family",
+      ref: "Arolsen Archives, DocID 132004219, filed under Yad Vashem Archives", url: "https://collections.arolsen-archives.org/en/document/132004219", link: "See it at the Arolsen Archives",
+      text: "The back of a card from an office in New York that helped people find lost relatives. It is the only paper found so far that says where Menahem was in those years.",
+      spots: [
+        [4.5, 1.3, 53, 2.9, "JDC Jerusalem, 1/10/46", "The Joint Distribution Committee, an American Jewish aid organisation, passed on the request. The date is probably 10 January 1946."],
+        [9, 4.3, 80, 2.8, "Mendel Shimchovitch", "Menahem, under his name at birth."],
+        [5, 7.1, 92, 2.7, "Fled Warsaw 11/3/39", "Most likely 3 November 1939. The family remembers that he left before the war."],
+        [5, 9.8, 94.5, 2.8, "Nizhny Tagil, Telman Street 43/1", "His address, in the Urals."],
+        [5, 12.6, 94.5, 2.8, "Joe Rambam and Anna Dobrish", "The people he is looking for: his mother's brother and sister."],
+        [5, 15.5, 65, 2.8, "“Applicant is same as person sought”", "The clerk sees that Anna, whom Menahem is looking for, is the Anna who filled in the front."],
+      ],
+    },
+    r1945: {
+      year: "1945", b: "szymchowicz", tall: true, src: "pictures/1945-card-front", title: "Anna looks for her sister",
+      ref: "Arolsen Archives, DocID 132004218, filed under Yad Vashem Archives", url: "https://collections.arolsen-archives.org/en/document/132004218", link: "See it at the Arolsen Archives",
+      text: "The front of the same card. The war is not over yet, and Anna Dobrish in New York is asking about her family in Warsaw.",
+      spots: [
+        [4, 4.5, 54, 4.6, "Cirla Szymckowicz, née Rambam", "Menahem's mother. “MN” means maiden name."],
+        [4, 22, 71, 3.6, "Nowolipki 49, Warsaw", "Her last known address."],
+        [3.5, 33.6, 82, 5.4, "Israel Rambam, 1897", "“B” is for brother. This is Szaje, who kept the restaurant."],
+        [36, 40.4, 21, 6.2, "LOC", "Nobody is sure what this stamp means. It may stand for “located”."],
+        [2.5, 69, 90, 3.8, "Anna Dobrish", "The person who is asking, and her address in New York."],
+        [50.5, 82.8, 35, 6.6, "HIAS, and “Mendel”", "The aid agency that sent the request. Someone later added a case number and Menahem's name by hand."],
+      ],
+    },
     r1925: {
       year: "1925", img: "1925-marriage-david-khana", title: "David and Khana get married",
       ref: ARCH + "Р-5899-2-6, act 135", url: COMMONS_1925,
