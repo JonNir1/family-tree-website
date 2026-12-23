@@ -44,7 +44,7 @@
     (u.maybe || []).forEach((c) => kid(c, "maybe"));
   });
   /* big family names, readable even when the whole tree is in view */
-  const signs = [["Kronfeld", 2, 2.55, "kronfeld"], ["Schönberg", 5, 1.55, "kronfeld"], ["Deutsch", 10.35, 2.55, "deutsch"], ["Steiner", 13, 2.55, "deutsch"], ["Rambam", 18.2, 2.55, "szymchowicz"], ["Szymchowicz", 22.8, 0.55, "szymchowicz"], ["Shtafinsky", 31.3, 0.4, "shtafinsky"], ["Soltanov", 34.3, 1.55, "shtafinsky"]]
+  const signs = [["Kronfeld", 2, 2.55, "kronfeld"], ["Schönberg", 5.5, 1.55, "kronfeld"], ["Deutsch", 10.35, 2.55, "deutsch"], ["Steiner", 13, 2.55, "deutsch"], ["Rambam", 18.2, 2.55, "szymchowicz"], ["Szymchowicz", 22.8, 0.55, "szymchowicz"], ["Shtafinsky", 31.3, 0.4, "shtafinsky"], ["Soltanov", 34.3, 1.55, "shtafinsky"]]
     .map(([t, x, y, b]) => `<text class="sign" data-b="${b}" x="${PAD + x * COL + CW / 2}" y="${PAD + y * ROW}" text-anchor="middle">${t}</text>`).join("");
   canvas.style.width = W + "px";
   canvas.style.height = H + "px";

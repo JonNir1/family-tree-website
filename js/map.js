@@ -46,14 +46,14 @@
   ];
 
   const at = {
-    zagreb: [15.98, 45.81, "Zagreb"], coast: [14.57, 45.27, "Kraljevica"], rab: [14.76, 44.76, "Rab"], banija: [16.28, 45.33, "Banija"],
+    zagreb: [15.98, 45.81, "Zagreb"], coast: [14.57, 45.27, "Kraljevica"], rijeka: [14.42, 45.32, "Rijeka"], rab: [14.76, 44.76, "Rab"], banija: [16.28, 45.33, "Banija"],
     budapest: [19.04, 47.5, "Budapest"], istanbul: [28.98, 41.02, "Istanbul"], aleppo: [37.16, 36.2, "Aleppo"], beirut: [35.5, 33.89, "Beirut"], rosh: [35.1, 33.09, "Rosh HaNikra"], atlit: [34.95, 32.69, "Atlit"], shaar: [35.11, 32.72, "Sha'ar HaAmakim"], haifa: [35.0, 32.8, "Haifa"], jerusalem: [35.21, 31.77, "Jerusalem"],
     ger: [21.24, 51.98, "Góra Kalwaria"], lodz: [19.46, 51.76, "Łódź"], warsaw: [21.01, 52.23, "Warsaw"], ussr: [38.5, 54.2, "Somewhere in the USSR"],
     helm: [31.8, 49.86, "Helmiaziv"], zolo: [32.04, 49.67, "Zolotonosha"],
     press: [17.11, 48.15, "Pressburg (Bratislava)"], bielsko: [19.05, 49.82, "Bielsko"], lwow: [24.03, 49.84, "Lwów"], tagil: [45.5, 56.2, "Nizhny Tagil, the Urals →"], siberia: [45.5, 55.4, "Siberia, far to the east →"],
   };
 
-  /* u:true = we don't know the way between the previous stop and this one. z = map width in degrees */
+  /* u:true = we don't know the way between the previous stop and this one. z = map width in degrees. via = points on the way, for a leg by sea */
   const journeys = {
     esther: { b: "deutsch", name: "Esther, 1943", steps: [
       { a: "zagreb", z: 9, w: "7 February 1943", h: "Eleven children leave", t: "They set out from the Jewish community's building at Trenkova 9. The youngest is 11, the oldest 16. A nurse takes them as far as the Hungarian border.", s: "lebl" },
@@ -71,7 +71,8 @@
       { a: "rab", z: 3, w: "June 1943", h: "The island of Rab", t: "The prisoners are moved to a camp on the island.", s: "romano zbl-zdenko" },
       { a: "banija", z: 4.5, w: "9 September 1943", h: "With the partisans", t: "He joins the Rab Jewish Battalion, then units of the 7th Banija Division. Vlado Granski, the son of his cousin Stefa, joins on the same day. The pin marks the Banija region; we don't know exactly where he fought.", s: "romano zbl-zdenko" },
       { a: "zagreb", z: 6, w: "1945", h: "Home, for a while", t: "His name is on the list of survivors who returned to Zagreb. He starts to study engineering.", s: "yv-zdenko-1945 zbl-zdenko" },
-      { a: "haifa", z: 26, u: true, w: "1948", h: "To Israel", t: "He emigrates in 1948. How he travelled is not known. He studies at the Technion, becomes a doctor of engineering, and dies in Haifa in 1998.", s: "zbl-zdenko" },
+      { a: "rijeka", z: 4.5, w: "15 December 1948", h: "Aboard the Radnik", t: "The ship leaves the Rijeka area with 919 emigrants. Zdenko and his mother are on the list. So are Vlado and Stefa Granski, and Esther's parents and brother.", s: "radovanovic ship-kronfeld ship-deutsch" },
+      { a: "haifa", z: 27, via: "14.22,45 14,44.4 15.3,43.4 17.2,42.2 18.75,40.7 19,39 20.6,37.2 22.4,35.9 24.5,34.4 27.5,34 31.5,33.2", w: "20 December 1948", h: "Five days at sea", t: "The Radnik reaches Haifa, and its passengers are sent on to Atlit. We drew the line through the sea, but the exact route is not known. Zeev studies at the Technion, becomes a doctor of engineering, and dies in Haifa in 1998.", s: "radovanovic ship-kronfeld zbl-zdenko" },
     ] },
     menahem: { b: "szymchowicz", name: "Menahem, 1922–2015", steps: [
       { a: "ger", z: 4.5, w: "Before 1922", h: "The town of the father", t: "His father's family lived in Góra Kalwaria, Ger in Yiddish, from at least the 1850s.", s: "gk-1859 gk-1902" },
@@ -151,6 +152,7 @@
     [box, panel].forEach((x) => { x.dataset.b = j.b; });
     legs.innerHTML = j.steps.slice(1).map((s, i) => {
       const a = at[j.steps[i].a], b = at[s.a], x0 = px(a[0]), y0 = py(a[1]), x1 = px(b[0]), y1 = py(b[1]);
+      if (s.via) return `<path class="leg" d="${smooth([[x0, y0], ...pts(s.via), [x1, y1]])}"/>`;
       const bend = i % 2 ? -0.13 : 0.13;
       return `<path class="leg ${s.u ? "unknown" : ""}" d="M ${x0} ${y0} Q ${(x0 + x1) / 2 + (y1 - y0) * bend} ${(y0 + y1) / 2 - (x1 - x0) * bend} ${x1} ${y1}"/>`;
     }).join("");
