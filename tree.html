@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The tree · How we got to Haifa</title>
+<meta name="description" content="The whole family tree. Tap anyone to see who they were and how we know.">
+<meta property="og:title" content="The tree · How we got to Haifa">
+<meta property="og:description" content="The whole family tree. Tap anyone to see who they were and how we know.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#eef5f4">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bona+Nova:wght@400;700&family=Rubik:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<noscript><p style="padding:1rem">This site needs JavaScript for its menu, source links, tree and map.</p></noscript>
+<main id="main">
+<div class="wrap" style="padding-top:2.5rem">
+<h1>The tree</h1>
+<p class="intro">The oldest are at the top. Tap anyone to see who they were, how they are related, and which paper says so. A dashed frame means that the link is likely but not proven.</p>
+<div class="treebar">
+<button class="chip plain" data-show="all">Everyone</button>
+<button class="chip" data-b="kronfeld" data-show="kronfeld">Kronfeld</button>
+<button class="chip" data-b="deutsch" data-show="deutsch">Deutsch</button>
+<button class="chip" data-b="szymchowicz" data-show="szymchowicz">Szymchowicz</button>
+<button class="chip" data-b="shtafinsky" data-show="shtafinsky">Shtafinsky</button>
+<input class="find" list="everyone" placeholder="Find a person" aria-label="Find a person"><datalist id="everyone"></datalist>
+<span id="nohit" role="status" hidden>Nobody by that name.</span>
+<div class="zoom"><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="in" aria-label="Zoom in">+</button></div>
+</div>
+</div>
+<div class="treebox"><div class="stage" tabindex="0" aria-label="Family tree, scrollable"><div class="sizer"><div class="canvas"></div></div></div><aside class="card" aria-live="polite" hidden></aside></div>
+</main>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/tree.js"></script>
+</body>
+</html>
