@@ -1,6 +1,6 @@
 /* The whole site reads from this file: sources, people, unions, records, facts.
    To add a person, add an entry to `people` and, if needed, to `unions`.
-   Living people: first names only, no places, and no dates unless the family asked for them. */
+   Living people: first names only, and no dates or places unless the family asked for them (then year and city only). */
 (function () {
   const YV = "https://collections.yadvashem.org/en/names/";
   const REG = "https://metryki.genealodzy.pl/index.php?op=pg&id=1123&";
@@ -213,10 +213,10 @@
     krenia: { b: "shtafinsky", x: 31.9, y: 5, living: true, name: "Krenia", dates: "", text: "Riva's sister.", src: ["family"] },
 
     /* ---- the next generation: b "all", and `mix` gives the colours of both parents ---- */
-    maya: { b: "all", mix: ["kronfeld", "deutsch"], x: 14.2, y: 6, living: true, name: "Maya", dates: "", text: "Child of Zeev and Esther.", src: ["family"] },
-    dan: { b: "all", mix: ["kronfeld", "deutsch"], x: 15.4, y: 6, living: true, name: "Dan", alt: "Danny", dates: "b. 1953", text: "Child of Zeev and Esther. Married to Tsila, and with them all eight families meet.", src: ["family"] },
-    tsila: { b: "all", mix: ["szymchowicz", "shtafinsky"], x: 16.4, y: 6, living: true, name: "Tsila", dates: "b. 1957", text: "Child of Menahem and Riva. Married to Dan, and with them all eight families meet.", src: ["family"] },
-    shimon: { b: "all", mix: ["szymchowicz", "shtafinsky"], x: 17.6, y: 6, living: true, name: "Shimon", dates: "", text: "Child of Menahem and Riva.", src: ["family"] },
+    maya: { b: "all", mix: ["kronfeld", "deutsch"], x: 14.2, y: 6, living: true, name: "Maya", dates: "", text: "Daughter of Zeev and Esther.", src: ["family"] },
+    dan: { b: "all", mix: ["kronfeld", "deutsch"], x: 15.4, y: 6, living: true, name: "Dan", alt: "Danny", dates: "b. 1953, Jerusalem", text: "Son of Zeev and Esther, born in Jerusalem. He married Tsila, and with them all eight families meet.", src: ["family"] },
+    tsila: { b: "all", mix: ["szymchowicz", "shtafinsky"], x: 16.4, y: 6, living: true, name: "Tsila", dates: "b. 1957, Warsaw", text: "Daughter of Menahem and Riva, born in Warsaw. She married Dan, and with them all eight families meet.", src: ["family"] },
+    shimon: { b: "all", mix: ["szymchowicz", "shtafinsky"], x: 17.6, y: 6, living: true, name: "Shimon", dates: "", text: "Son of Menahem and Riva.", src: ["family"] },
 
     today: { b: "all", x: 15.9, y: 7.1, name: "Our family today", dates: "", text: "Dan and Tsila's family. This part of the tree is for the family to fill in.", src: [], today: true },
   };
