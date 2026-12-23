@@ -59,9 +59,10 @@
   /* ---- zoom and movement ---- */
   /* on a phone the card covers the bottom, so leave room to scroll the lowest people above it */
   function sizeUp() { sizer.style.height = H * zoom + (innerWidth < 640 && !card.hidden ? stage.clientHeight * 0.62 : 0) + "px"; }
+  const wholeTree = () => Math.min(stage.clientWidth / W, stage.clientHeight / H);
   function setZoom(z, keep) {
     const old = zoom, mx = (stage.scrollLeft + stage.clientWidth / 2) / old, my = (stage.scrollTop + stage.clientHeight / 2) / old;
-    zoom = Math.min(1.5, Math.max(0.2, z));
+    zoom = Math.min(1.5, Math.max(Math.min(0.2, wholeTree()), z));
     canvas.style.transform = `scale(${zoom})`;
     sizer.style.width = W * zoom + "px";
     sizeUp();
@@ -76,7 +77,7 @@
     const xs = ids.map(cx), ys = ids.map(cy);
     const x0 = Math.min(...xs) - CW, x1 = Math.max(...xs) + CW, y0 = Math.min(...ys) - CH, y1 = Math.max(...ys) + CH;
     const fit = Math.min(stage.clientWidth / (x1 - x0), stage.clientHeight / (y1 - y0));
-    setZoom(b === "all" ? fit : Math.min(1, Math.max(0.62, fit)), false);
+    setZoom(b === "all" ? wholeTree() : Math.min(1, Math.max(0.62, fit)), false);
     /* on small screens a branch does not fit, so aim at the grandparent */
     const g = b !== "all" && fit < 0.62 && F.branches[b].grandparent;
     g ? centre(cx(g), cy(g) - ROW) : centre((x0 + x1) / 2, (y0 + y1) / 2);

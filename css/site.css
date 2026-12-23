@@ -186,7 +186,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .chip.plain { background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
 .find { border: 1.5px solid var(--line); background: var(--paper); border-radius: 99px; padding: 0.45rem 1.05rem; font: inherit; width: 14rem; max-width: 100%; color: var(--ink); }
 .zoom { display: flex; gap: 0.35rem; margin-left: auto; }
-.zoom button { width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 0; background: var(--ink); color: #fff; font-size: 1.25rem; line-height: 1; }
+.zoom button { display: grid; place-items: center; padding: 0; width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 0; background: var(--ink); color: #fff; font-size: 1.25rem; line-height: 1; }
 .treebox { position: relative; }
 .stage { display: flex; height: min(76vh, 54rem); overflow: auto; background: var(--paper); border-block: 1px solid var(--line); cursor: grab; overscroll-behavior: contain; }
 .stage.drag { cursor: grabbing; user-select: none; scroll-behavior: auto; }
@@ -223,6 +223,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .card .rel button { border: 0; background: none; padding: 0; color: var(--branch); text-decoration: underline; text-underline-offset: 0.18em; text-align: left; }
 .card h3 { margin-top: 1rem; }
 .card ul { padding-left: 1.1rem; margin: 0.3rem 0 1rem; font-size: 0.95rem; }
+@media (max-width: 40rem) { .sizer { margin-top: 0.5rem !important; } .treebar .find { flex: 1 1 7rem; width: 7rem; min-width: 0; } }
 @media (max-width: 40rem) { .card { inset: auto 0.6rem 0.6rem; width: auto; max-height: 62%; } }
 
 /* ---- map ---- */
