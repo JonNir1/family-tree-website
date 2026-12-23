@@ -1,6 +1,6 @@
 /* The whole site reads from this file: sources, people, unions, records, facts.
    To add a person, add an entry to `people` and, if needed, to `unions`.
-   Living people: first names only, no dates, no places. */
+   Living people: first names only, no places, and no dates unless the family asked for them. */
 (function () {
   const YV = "https://collections.yadvashem.org/en/names/";
   const REG = "https://metryki.genealodzy.pl/index.php?op=pg&id=1123&";
@@ -212,7 +212,13 @@
     riva: { b: "shtafinsky", x: 30.7, y: 5, star: true, name: "Riva Simhoni", alt: "née Shtafinsky · ריבה שמחוני", dates: "1926 – 2026", text: "Born in Zolotonosha, a teacher, married to Menahem for sixty-six years. She died in October 2026, six weeks before her hundredth birthday.", src: ["gravez-riva", "family"], page: "riva.html" },
     krenia: { b: "shtafinsky", x: 31.9, y: 5, living: true, name: "Krenia", dates: "", text: "Riva's sister.", src: ["family"] },
 
-    today: { b: "all", x: 19.9, y: 6.9, name: "Our family today", dates: "", text: "Everyone who came after. This part of the tree is for the family to fill in.", src: [], today: true },
+    /* ---- the next generation: b "all", and `mix` gives the colours of both parents ---- */
+    maya: { b: "all", mix: ["kronfeld", "deutsch"], x: 14.2, y: 6, living: true, name: "Maya", dates: "", text: "Child of Zeev and Esther.", src: ["family"] },
+    dan: { b: "all", mix: ["kronfeld", "deutsch"], x: 15.4, y: 6, living: true, name: "Dan", alt: "Danny", dates: "b. 1953", text: "Child of Zeev and Esther. Married to Tsila, and with them all eight families meet.", src: ["family"] },
+    tsila: { b: "all", mix: ["szymchowicz", "shtafinsky"], x: 16.4, y: 6, living: true, name: "Tsila", dates: "b. 1957", text: "Child of Menahem and Riva. Married to Dan, and with them all eight families meet.", src: ["family"] },
+    shimon: { b: "all", mix: ["szymchowicz", "shtafinsky"], x: 17.6, y: 6, living: true, name: "Shimon", dates: "", text: "Child of Menahem and Riva.", src: ["family"] },
+
+    today: { b: "all", x: 15.9, y: 7.1, name: "Our family today", dates: "", text: "Dan and Tsila's family. This part of the tree is for the family to fill in.", src: [], today: true },
   };
 
   /* parents -> children. dashed = likely, not proven */
@@ -248,8 +254,9 @@
     { p: ["beniamin", "kreinya"], c: ["david"], maybe: ["dveira", "sura89"] },
     { p: ["nison", "rivka"], c: ["khana", "belka", "doba", "izrail", "leiba"] },
     { p: ["david", "khana"], c: ["riva", "krenia"] },
-    { p: ["zeev", "esther"], c: ["today"], far: true },
-    { p: ["menahem", "riva"], c: ["today"], far: true },
+    { p: ["zeev", "esther"], c: ["maya", "dan"], far: true },
+    { p: ["menahem", "riva"], c: ["shimon", "tsila"], far: true },
+    { p: ["dan", "tsila"], c: ["today"] },
   ];
 
   const ARCH = "State Archive of Cherkasy Oblast, ";

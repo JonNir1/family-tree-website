@@ -22,14 +22,13 @@
   F.unions.forEach((u) => {
     const b = P[u.p[0]].b, y = cy(u.p[0]);
     if (u.far) {
-      /* the farther partner flows along the bottom, the nearer one joins from above */
-      const tx = cx("today"), ty = top("today") + CH / 2;
+      /* the grandparents stand far apart: both flow through the gap below their row, side by side, down to each child */
+      const mid = top(u.p[0]) + CH + (ROW - CH) / 2, R = 34, tx = cx(u.c[0]);
       const byDistance = [...u.p].sort((a, b) => Math.abs(cx(b) - tx) - Math.abs(cx(a) - tx));
-      byDistance.forEach((p, i) => {
-        const x = cx(p), y0 = top(p) + CH, y1 = ty + (i ? -5 : 5), dir = Math.sign(tx - x);
-        const d = Math.abs(tx - x) < CW ? `M ${x} ${y0} L ${x} ${ty}` : `M ${x} ${y0} C ${x} ${y1} ${x} ${y1} ${x + dir * 110} ${y1} L ${tx} ${y1}`;
-        line(d, P[p].b, [p, "today"], "far");
-      });
+      byDistance.forEach((p, i) => u.c.forEach((c) => {
+        const x = cx(p), y0 = top(p) + CH, off = i ? -5 : 5, y1 = mid + off, dir = Math.sign(cx(c) - x), x1 = cx(c) - dir * off;
+        line(`M ${x} ${y0} Q ${x} ${y1} ${x + dir * R} ${y1} L ${x1 - dir * R} ${y1} Q ${x1} ${y1} ${x1} ${top(c)}`, P[p].b, [p, c], "far");
+      }));
       return;
     }
     let mx = cx(u.p[0]), sy = top(u.p[0]) + CH;
@@ -50,9 +49,10 @@
   canvas.style.width = W + "px";
   canvas.style.height = H + "px";
   canvas.innerHTML = `<svg width="${W}" height="${H}" aria-hidden="true">${edges}${signs}</svg>` + Object.entries(P).map(([id, p]) => {
-    const cls = ["node", p.star && "star", p.sure === false && "maybe", p.today && "today"].filter(Boolean).join(" ");
+    const cls = ["node", p.star && "star", p.sure === false && "maybe", p.today && "today", p.mix && "mix"].filter(Boolean).join(" ");
+    const mix = p.mix ? `;--one:var(--${p.mix[0]}-tint);--two:var(--${p.mix[1]}-tint)` : "";
     const left = p.today ? cx(id) - 115 : PAD + p.x * COL;
-    return `<button class="${cls}" data-b="${p.b}" data-id="${id}" style="left:${left}px;top:${top(id)}px"><b>${p.name}</b>${p.dates ? `<span>${p.dates}</span>` : ""}</button>`;
+    return `<button class="${cls}" data-b="${p.b}" data-id="${id}" style="left:${left}px;top:${top(id)}px${mix}"><b>${p.name}</b>${p.dates ? `<span>${p.dates}</span>` : ""}</button>`;
   }).join("");
   const nodeOf = (id) => canvas.querySelector(`[data-id="${id}"]`);
 
@@ -100,7 +100,7 @@
   /* ---- one person ---- */
   function kinOf(id) {
     const kin = new Set([id]);
-    const walk = (map, x) => (map[x] || []).forEach((y) => { if (!kin.has(y) && y !== "today") { kin.add(y); walk(map, y); } });
+    const walk = (map, x) => (map[x] || []).forEach((y) => { if (!kin.has(y)) { kin.add(y); walk(map, y); } });
     walk(parents, id);
     const down = new Set(kin); walk(children, id); down.forEach((x) => kin.add(x));
     (partners[id] || []).forEach((x) => kin.add(x));
@@ -120,7 +120,7 @@
       ${p.alt ? `<p class="alt">${p.alt}</p>` : ""}${p.dates ? `<p class="dates">${p.dates}</p>` : ""}
       ${p.sure === false ? `<p><span class="sure">Link is likely, not proven</span></p>` : ""}
       <p>${p.text}</p>
-      ${people("Parents", parents[id])}${people("Partner", partners[id])}${people("Children", (children[id] || []).filter((c) => c !== "today"))}${(p.also || []).map(([l, i]) => people(l, [i])).join("")}
+      ${people("Parents", parents[id])}${people("Partner", partners[id])}${people("Children", children[id])}${(p.also || []).map(([l, i]) => people(l, [i])).join("")}
       ${p.src.length ? `<h3>Where this comes from</h3><ul>${p.src.map((s) => `<li>${F.link(s, F.esc(F.sources[s].title))}</li>`).join("")}</ul>` : ""}
       ${p.page ? `<a class="btn" href="${p.page}">Read ${p.name.split(" ")[0]}'s story</a>` : ""}`;
     card.hidden = false;

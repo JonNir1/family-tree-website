@@ -208,11 +208,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .node.maybe { background: var(--paper); outline: 2px dashed var(--branch); outline-offset: -2px; }
 .node.star { background: var(--branch); color: #fff; }
 .node.star b { font-size: 20px; }
+.node.mix { background: linear-gradient(105deg, var(--one) 50%, var(--two) 50%); }
 .node.today { background: var(--sea); color: #fff; width: 230px; border-radius: 40px; }
 .node.today b { font-size: 21px; }
 .node.on { box-shadow: 0 0 0 4px var(--ink); z-index: 4; }
 .dimmed .node:not(.kin):not(.on) { background: color-mix(in srgb, var(--tint) 45%, #fff); color: color-mix(in srgb, var(--ink) 45%, #fff); }
-.dimmed .node.star:not(.kin):not(.on), .dimmed .node.today:not(.on) { background: color-mix(in srgb, var(--branch) 35%, #fff); color: #fff; }
+.dimmed .node.star:not(.kin):not(.on), .dimmed .node.today:not(.kin):not(.on) { background: color-mix(in srgb, var(--branch) 35%, #fff); color: #fff; }
 .dimmed .edge:not(.kin) { opacity: 0.13; }
 .card { position: absolute; top: 1rem; right: 1rem; width: min(22rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); overflow: auto; background: var(--paper); border-radius: 1.2rem; box-shadow: 0 10px 40px rgb(21 40 58 / 0.24); padding: 1.3rem 1.4rem 1.4rem; z-index: 10; }
 .card h2 { font-size: 1.7rem; padding-right: 2.2rem; color: var(--branch); }
