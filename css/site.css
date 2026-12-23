@@ -275,6 +275,10 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .scan button.spot:hover, .scan button.spot.on { background: color-mix(in srgb, var(--branch) 26%, transparent); }
 .record.tall .scan { max-width: 40rem; }
 .scan button.spot.on { box-shadow: 0 0 0 3px var(--ink); }
+/* typed lists: a highlighter instead of a frame, so thin lines stay readable */
+.record.lines button.spot { border: 0; border-radius: 2px; background: color-mix(in srgb, var(--branch) 20%, #fff); mix-blend-mode: multiply; transform: skewY(var(--tilt)); }
+.record.lines button.spot:hover, .record.lines button.spot.on { background: color-mix(in srgb, var(--branch) 42%, #fff); }
+.record.lines button.spot.on { box-shadow: none; }
 .decode { background: var(--tint); border-radius: 1rem; padding: 1rem 1.2rem; min-height: 8.5rem; margin-top: 1rem; }
 .decode b { font: 700 1.25rem/1.25 var(--display); display: block; margin-bottom: 0.35rem; }
 .decode p { margin: 0 0 0.6rem; }
