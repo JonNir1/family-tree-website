@@ -10,10 +10,10 @@
   const feeders = [
     { id: "kronfeld", name: "Kronfeld", b: "kronfeld", k: 0, lane: 0.02, from: 1886, join: 1922, to: "zeev" },
     { id: "schonberg", name: "Schönberg", b: "kronfeld", k: 1, lane: 0.14, from: 1881, join: 1922, to: "zeev" },
-    { id: "deutsch", name: "Deutsch", b: "deutsch", k: 0, lane: 0.29, from: 1866, join: 1924, to: "esther" },
+    { id: "deutsch", name: "Deutsch", b: "deutsch", k: 0, lane: 0.29, from: 1835, join: 1924, to: "esther" },
     { id: "steiner", name: "Steiner", b: "deutsch", k: 1, lane: 0.41, from: 1822, join: 1924, to: "esther" },
     { id: "szymchowicz", name: "Szymchowicz", b: "szymchowicz", k: 0, lane: 0.57, from: 1822, join: 1922, to: "menahem" },
-    { id: "rambam", name: "Rambam", b: "szymchowicz", k: 1, lane: 0.69, from: 1859, join: 1922, to: "menahem" },
+    { id: "rambam", name: "Rambam", b: "szymchowicz", k: 1, lane: 0.69, from: 1835, join: 1922, to: "menahem" },
     { id: "shtafinsky", name: "Shtafinsky", b: "shtafinsky", k: 0, lane: 0.85, from: 1798, join: 1926, to: "riva" },
     { id: "soltanov", name: "Soltanov", b: "shtafinsky", k: 1, lane: 0.97, from: 1863, join: 1926, to: "riva" },
   ];
@@ -27,6 +27,7 @@
     { on: "shtafinsky", y: 1835, t: "A clerk in Zolotonosha counts Evel, Sura and their children. Their son Yankel is six.", s: "rec-1835", l: "records.html#r1835" },
     { on: "szymchowicz", y: 1859, t: "Szyja Szymchowicz is born in Góra Kalwaria. Menahem is his great-grandson.", s: "gk-1859", l: "menahem.html" },
     { on: "steiner", y: 1865, t: "Marcus, a tailor's son, is born in Pressburg. He will be the chief rabbi of Bielsko, and Esther's grandfather.", s: "markus-1865 herman-1900", l: "esther.html#pressburg" },
+    { on: "deutsch", y: 1900, t: "Julio Deutsch, a timber man from Sisak, marries Laura Freund in Hungary. They will be Esther's grandparents.", s: "julio-1900", l: "esther.html#sisters" },
     { on: "rambam", y: 1862, t: "A teacher in Wyszogród registers his son Dawid, three years late. He is very probably Menahem's grandfather.", s: "wysz-1862", l: "menahem.html#rambam" },
     { on: "kronfeld", y: 1907, at: 1905, t: "Paul Kronfeld, 20, sails from Bremen to New York. He is very probably Zeev's uncle.", s: "ship-paul", l: "zeev.html#paul" },
     { on: "steiner", y: 1896, t: "Markus Steiner becomes chief rabbi of Bielsko.", s: "wiki-steiner-pl", l: "esther.html" },
