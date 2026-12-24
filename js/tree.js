@@ -18,9 +18,14 @@
     [...u.c, ...(u.maybe || [])].forEach((c) => u.p.forEach((p) => { add(parents, c, p); add(children, p, c); }));
   });
 
+  /* ---- the people we descend from: every parent, and every likely parent, above "Our family today" ---- */
+  const direct = new Set(["today"]);
+  (function up(id) { (parents[id] || []).forEach((p) => { if (!direct.has(p)) { direct.add(p); up(p); } }); })("today");
+  let pruned = false;
+
   /* ---- lines ---- */
   let edges = "";
-  const line = (d, b, ids, cls) => { edges += `<path class="edge ${cls || ""}" data-b="${b}" data-ids="${ids.join(" ")}" d="${d}"/>`; };
+  const line = (d, b, ids, cls) => { edges += `<path class="edge ${cls || ""} ${ids.every((i) => direct.has(i)) ? "direct" : ""}" data-b="${b}" data-ids="${ids.join(" ")}" d="${d}"/>`; };
   F.unions.forEach((u) => {
     const b = P[u.p[0]].b, y = cy(u.p[0]);
     if (u.far) {
@@ -58,6 +63,17 @@
   }).join("");
   const nodeOf = (id) => canvas.querySelector(`[data-id="${id}"]`);
 
+  /* ---- "Ancestors only" ---- */
+  const toggle = document.querySelector(".chip.direct");
+  function prune(on) {
+    pruned = on;
+    toggle.setAttribute("aria-pressed", on);
+    canvas.classList.toggle("pruned", on);
+    canvas.querySelectorAll(".node").forEach((n) => { n.inert = on && !direct.has(n.dataset.id); });
+    const now = canvas.querySelector(".node.on");
+    if (now && now.inert) close();
+  }
+
   /* ---- zoom and movement ---- */
   /* on a phone the card covers the bottom, so leave room to scroll the lowest people above it */
   function sizeUp() { sizer.style.height = H * zoom + (innerWidth < 640 && !card.hidden ? stage.clientHeight * 0.62 : 0) + "px"; }
@@ -75,7 +91,7 @@
     stage.scrollTo({ left: x * zoom - stage.clientWidth / 2, top: y * zoom - stage.clientHeight / 2, behavior: smooth && !calm ? "smooth" : "auto" });
   }
   function showBranch(b) {
-    const ids = Object.keys(P).filter((id) => b === "all" || P[id].b === b);
+    const ids = Object.keys(P).filter((id) => (b === "all" || P[id].b === b) && (!pruned || direct.has(id)));
     const xs = ids.map(cx), ys = ids.map(cy);
     const x0 = Math.min(...xs) - CW, x1 = Math.max(...xs) + CW, y0 = Math.min(...ys) - CH, y1 = Math.max(...ys) + CH;
     const fit = Math.min(stage.clientWidth / (x1 - x0), stage.clientHeight / (y1 - y0));
@@ -86,7 +102,8 @@
   }
   document.querySelector("[data-zoom=in]").onclick = () => setZoom(zoom * 1.25);
   document.querySelector("[data-zoom=out]").onclick = () => setZoom(zoom / 1.25);
-  document.querySelectorAll("[data-show]").forEach((x) => { x.onclick = () => { close(); showBranch(x.dataset.show); }; });
+  document.querySelectorAll("[data-show]").forEach((x) => { x.onclick = () => { close(); if (x.matches(".chip.plain")) prune(false); showBranch(x.dataset.show); }; });
+  toggle.onclick = () => prune(!pruned);
 
   let drag = null, moved = false;
   stage.addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse" && e.button === 0) { drag = [e.clientX, e.clientY, stage.scrollLeft, stage.scrollTop]; moved = false; } });
@@ -111,6 +128,7 @@
   const people = (label, ids) => ids && ids.length ? `<p class="rel">${label}: ${ids.map((i) => `<button data-go="${i}">${P[i].name}</button>`).join(", ")}</p>` : "";
   function open(id, move, instant) {
     const p = P[id];
+    if (pruned && !direct.has(id)) prune(false); /* found by name, or through a link on a card */
     canvas.querySelectorAll(".on").forEach((x) => x.classList.remove("on"));
     nodeOf(id).classList.add("on");
     canvas.classList.toggle("dimmed", !p.today);

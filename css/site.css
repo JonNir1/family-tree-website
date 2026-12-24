@@ -184,11 +184,13 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .next { display: flex; flex-wrap: wrap; gap: 1rem 2.5rem; align-items: center; justify-content: space-between; padding-block: 2.5rem; }
 
 /* ---- tree ---- */
-.treebar { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 1.5rem 0 1rem; }
+.treebar { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin: 1.5rem 0 1rem; }
 .chip { border: 0; border-radius: 99px; padding: 0.5rem 1.05rem; background: var(--branch); color: #fff; font-weight: 500; }
 .chip:hover { filter: brightness(0.88); }
 .chip.plain { background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--line); }
-.find { border: 1.5px solid var(--line); background: var(--paper); border-radius: 99px; padding: 0.45rem 1.05rem; font: inherit; width: 14rem; max-width: 100%; color: var(--ink); }
+.chip.direct { background: var(--paper); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--ink); }
+.chip.direct[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.find { border: 1.5px solid var(--line); background: var(--paper); border-radius: 99px; padding: 0.45rem 1.05rem; font: inherit; flex: 1 1 8.8rem; width: 8.8rem; min-width: 0; max-width: 14rem; color: var(--ink); }
 .zoom { display: flex; gap: 0.35rem; margin-left: auto; }
 .zoom button { display: grid; place-items: center; padding: 0; width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 0; background: var(--ink); color: #fff; font-size: 1.25rem; line-height: 1; }
 .treebox { position: relative; }
@@ -215,6 +217,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .dimmed .node:not(.kin):not(.on) { background: color-mix(in srgb, var(--tint) 45%, #fff); color: color-mix(in srgb, var(--ink) 45%, #fff); }
 .dimmed .node.star:not(.kin):not(.on), .dimmed .node.today:not(.kin):not(.on) { background: color-mix(in srgb, var(--branch) 35%, #fff); color: #fff; }
 .dimmed .edge:not(.kin) { opacity: 0.13; }
+/* "Ancestors only": everyone else fades, and `inert` keeps them out of reach of clicks and the keyboard */
+.pruned .node[inert] { opacity: 0.1; }
+.pruned .edge:not(.direct) { opacity: 0.07; }
 .card { position: absolute; top: 1rem; right: 1rem; width: min(22rem, calc(100% - 2rem)); max-height: calc(100% - 2rem); overflow: auto; background: var(--paper); border-radius: 1.2rem; box-shadow: 0 10px 40px rgb(21 40 58 / 0.24); padding: 1.3rem 1.4rem 1.4rem; z-index: 10; }
 .card h2 { font-size: 1.7rem; padding-right: 2.2rem; color: var(--branch); }
 .card .face { margin: 0 0 0.9rem; width: 8rem; }
