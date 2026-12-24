@@ -4,8 +4,10 @@
   const COL = 146, ROW = 158, PAD = 60, CW = 132, CH = 76;
   const stage = document.querySelector(".stage"), sizer = document.querySelector(".sizer"), canvas = document.querySelector(".canvas");
   const card = document.querySelector(".card");
-  const cols = Math.max(...Object.values(P).map((p) => p.x)), W = PAD * 2 + cols * COL + CW, H = PAD * 2 + P.today.y * ROW + CH;
-  const cx = (id) => PAD + P[id].x * COL + CW / 2, top = (id) => PAD + P[id].y * ROW, cy = (id) => top(id) + CH / 2;
+  const xs = Object.values(P).map((p) => p.x), X0 = Math.min(...xs), Y0 = Math.min(...Object.values(P).map((p) => p.y));
+  const px = (x) => PAD + (x - X0) * COL, py = (y) => PAD + (y - Y0) * ROW;
+  const W = px(Math.max(...xs)) + CW + PAD, H = py(P.today.y) + CH + PAD;
+  const cx = (id) => px(P[id].x) + CW / 2, top = (id) => py(P[id].y), cy = (id) => top(id) + CH / 2;
   let zoom = 1;
 
   /* ---- family relations ---- */
@@ -44,14 +46,14 @@
     (u.maybe || []).forEach((c) => kid(c, "maybe"));
   });
   /* big family names, readable even when the whole tree is in view */
-  const signs = [["Kronfeld", 2, 2.55, "kronfeld"], ["Schönberg", 5.5, 1.55, "kronfeld"], ["Deutsch", 10.35, 2.55, "deutsch"], ["Steiner", 13, 2.55, "deutsch"], ["Rambam", 18.2, 2.55, "szymchowicz"], ["Szymchowicz", 22.8, 0.55, "szymchowicz"], ["Shtafinsky", 31.3, 0.4, "shtafinsky"], ["Soltanov", 34.3, 1.55, "shtafinsky"]]
-    .map(([t, x, y, b]) => `<text class="sign" data-b="${b}" x="${PAD + x * COL + CW / 2}" y="${PAD + y * ROW}" text-anchor="middle">${t}</text>`).join("");
+  const signs = [["Kronfeld", 2, 2.55, "kronfeld"], ["Schönberg", 5.5, 1.55, "kronfeld"], ["Deutsch", 9.6, 2.55, "deutsch"], ["Obernbreit", 13.1, 0.55, "deutsch"], ["Steiner", 10.9, 1.55, "deutsch"], ["Brody", 15.1, 1.9, "deutsch"], ["Rambam", 17.7, 1.55, "szymchowicz"], ["Szymchowicz", 22.8, 0.55, "szymchowicz"], ["Shtafinsky", 30.9, 0.4, "shtafinsky"], ["Soltanov", 34.8, 0.4, "shtafinsky"]]
+    .map(([t, x, y, b]) => `<text class="sign" data-b="${b}" x="${px(x) + CW / 2}" y="${py(y)}" text-anchor="middle">${t}</text>`).join("");
   canvas.style.width = W + "px";
   canvas.style.height = H + "px";
   canvas.innerHTML = `<svg width="${W}" height="${H}" aria-hidden="true">${edges}${signs}</svg>` + Object.entries(P).map(([id, p]) => {
     const cls = ["node", p.star && "star", p.sure === false && "maybe", p.today && "today", p.mix && "mix"].filter(Boolean).join(" ");
     const mix = p.mix ? `;--one:var(--${p.mix[0]}-tint);--two:var(--${p.mix[1]}-tint)` : "";
-    const left = p.today ? cx(id) - 115 : PAD + p.x * COL;
+    const left = p.today ? cx(id) - 115 : px(p.x);
     return `<button class="${cls}" data-b="${p.b}" data-id="${id}" style="left:${left}px;top:${top(id)}px${mix}"><b>${p.name}</b>${p.dates ? `<span>${p.dates}</span>` : ""}</button>`;
   }).join("");
   const nodeOf = (id) => canvas.querySelector(`[data-id="${id}"]`);

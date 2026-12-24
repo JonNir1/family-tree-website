@@ -49,6 +49,7 @@
     zagreb: [15.98, 45.81, "Zagreb"], coast: [14.57, 45.27, "Kraljevica"], rijeka: [14.42, 45.32, "Rijeka"], rab: [14.76, 44.76, "Rab"], banija: [16.28, 45.33, "Banija"],
     budapest: [19.04, 47.5, "Budapest"], istanbul: [28.98, 41.02, "Istanbul"], aleppo: [37.16, 36.2, "Aleppo"], beirut: [35.5, 33.89, "Beirut"], rosh: [35.1, 33.09, "Rosh HaNikra"], atlit: [34.95, 32.69, "Atlit"], shaar: [35.11, 32.72, "Sha'ar HaAmakim"], haifa: [35.0, 32.8, "Haifa"], jerusalem: [35.21, 31.77, "Jerusalem"],
     ger: [21.24, 51.98, "Góra Kalwaria"], lodz: [19.46, 51.76, "Łódź"], warsaw: [21.01, 52.23, "Warsaw"],
+    vienna: [16.37, 48.21, "Vienna"], wysz: [20.19, 52.39, "Wyszogród"], horod: [31.45, 49.29, "Horodyshche"],
     helm: [31.8, 49.86, "Helmiaziv"], zapor: [35.14, 47.84, "Zaporizhzhia"], makey: [37.97, 48.05, "Makeyevka"], moscow: [37.62, 55.75, "Moscow"], vladimir: [40.41, 56.13, "Vladimir"], luki: [30.52, 56.34, "Velikiye Luki"], east: [45.5, 53.6, "Somewhere in the east →"], zolo: [32.04, 49.67, "Zolotonosha"],
     press: [17.11, 48.15, "Pressburg (Bratislava)"], bielsko: [19.05, 49.82, "Bielsko"], lwow: [24.03, 49.84, "Lwów"], tagil: [45.5, 56.2, "Nizhny Tagil, the Urals →"], siberia: [45.5, 55.4, "Siberia, far to the east →"],
   };
@@ -76,7 +77,8 @@
     ] },
     menahem: { b: "szymchowicz", name: "Menahem, 1922–2015", steps: [
       { a: "ger", z: 4.5, w: "Before 1922", h: "The town of the father", t: "His father's family lived in Góra Kalwaria, Ger in Yiddish, from at least the 1850s.", s: "gk-1859 gk-1902" },
-      { a: "lodz", z: 4.5, u: true, w: "1900", h: "The city of the mother", t: "His mother, Cyrla-Brucha Rambam, was born in Łódź.", s: "pot-cyrla" },
+      { a: "wysz", z: 4.5, u: true, w: "1859", h: "The Rambams before Łódź", t: "His mother's father, Dawid Rambam, was very probably born here, the son of a man who taught children.", s: "wysz-1862" },
+      { a: "lodz", z: 4.5, w: "1900", h: "The city of the mother", t: "Later the Rambams lived in Łódź. His mother, Cyrla-Brucha, was born there.", s: "pot-cyrla lodz-1907" },
       { a: "warsaw", z: 4.5, w: "28 May 1922", h: "Born in Warsaw", t: "The family lived at Nowolipki 49, apartment 15.", s: "grave-menahem pot-symcha" },
       { a: "makey", z: 24, u: true, w: "1939–1941", h: "East", t: "On 3 November 1939, two months into the German occupation, he escapes to the USSR. He works as a labourer and an electrician, studies at a mining workers' school in Makeyevka, and in October 1941 is drafted into the Soviet army.", s: "bio-menahem card-back" },
       { a: "tagil", z: 34, u: true, w: "1943–1946", h: "The Urals", t: "From August 1943 he teaches physics and chemistry in the Urals. He serves again from December 1944 to October 1945, this time in the Polish army. In 1946 a card gives his address as Telman Street 43 in Nizhny Tagil, farther east than this map reaches.", s: "bio-menahem card-back" },
@@ -88,6 +90,7 @@
     ] },
     riva: { b: "shtafinsky", name: "Riva, 1926–2026", steps: [
       { a: "helm", z: 3, w: "1925", h: "The father's side", t: "David Shtafinsky was living in Helmiaziv when he married Khana, who lived in Zolotonosha.", s: "rec-1925" },
+      { a: "horod", z: 3, u: true, w: "1816–1858", h: "The mother's side, probably", t: "A Soltanov family lived in Horodyshche. By 1868 one of them, Aizik, was in Zolotonosha. We think that he was Khana's grandfather.", s: "sol-1816 sol-1858 sol-1868" },
       { a: "zolo", z: 3, w: "22 November 1926", h: "Born in Zolotonosha", t: "Her father's family had been in the town since at least 1835.", s: "gravez-riva rec-1835" },
       { a: "zapor", z: 9, w: "About 1928", h: "A furnace in Zaporizhzhia", t: "Riva is two or three when the family moves here. Her father works at a factory furnace. Her uncle Zinoviy lives in the city too.", s: "family yv-zinoviy" },
       { a: "east", z: 26, u: true, w: "1941", h: "The factory moves", t: "Before the Germans arrive, the factory and all its workers are sent east. We don't know which factory it was, or where it went, so this pin is only a guess.", s: "family" },
@@ -99,8 +102,9 @@
       { a: "haifa", z: 3, w: "2026", h: "Haifa", t: "She died in Haifa in October 2026, and shares a stone with Menahem.", s: "gravez-riva" },
     ] },
     rabbi: { b: "deutsch", name: "Rabbi Steiner, 1865–1940s", steps: [
-      { a: "press", z: 7, w: "1865", h: "Born in Pressburg", t: "Today the city is called Bratislava.", s: "wiki-steiner-pl" },
-      { a: "budapest", z: 7, w: "1882", h: "The seminary in Budapest", t: "He entered at about 17 and was ordained in 1895.", s: "wiki-steiner-pl" },
+      { a: "press", z: 7, w: "22 May 1865", h: "Born in Pressburg", t: "Today the city is called Bratislava. His father was a master tailor.", s: "markus-1865 herman-1900" },
+      { a: "budapest", z: 7, w: "From 1882 or 1884", h: "The seminary in Budapest", t: "He trained as a rabbi, wrote a doctorate on the Book of Micah, and was ordained in 1895.", s: "wiki-steiner-pl lexicon-1929 micah-1894" },
+      { a: "vienna", z: 7, w: "21 April 1895", h: "A wedding in Vienna", t: "He marries Bertha Brody, who was born in the city. Both their mothers were born Obernbreit.", s: "markus-1895 bertha-1874" },
       { a: "bielsko", z: 8, w: "1896–1939", h: "Chief rabbi of Bielsko", t: "He served this community for over forty years.", s: "wiki-steiner-pl wiki-steiner-he" },
       { a: "lwow", z: 11, w: "1939", h: "Flight to Lwów", t: "He fled east when the war began.", s: "wiki-steiner-pl" },
       { a: "siberia", z: 34, u: true, w: "1940–1945", h: "Deported", t: "He was arrested, deported to Siberia, and died there. One former pupil wrote that he died in Lwów.", s: "wiki-steiner-pl yv-steiner-1 yv-steiner-2" },
@@ -136,7 +140,7 @@
   }
 
   /* give each label a free spot beside its pin; hide the ones with no room */
-  const LEFT = ["luki", "moscow", "tagil", "atlit", "rab", "lodz", "siberia", "helm"];
+  const LEFT = ["vienna", "horod", "wysz", "luki", "moscow", "tagil", "atlit", "rab", "lodz", "siberia", "helm"];
   function placeLabels(c) {
     const W = box.clientWidth, H = box.clientHeight, k = c.w / W, taken = [];
     const all = [...pins.querySelectorAll(".pin")].map((g) => ({ g, t: g.querySelector("text"), x: (g.dataset.x - c.x) / k + W / 2, y: (g.dataset.y - c.y) / k + H / 2 }));
