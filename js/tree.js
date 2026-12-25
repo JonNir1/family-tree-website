@@ -51,7 +51,7 @@
     (u.maybe || []).forEach((c) => kid(c, "maybe"));
   });
   /* big family names, readable even when the whole tree is in view */
-  const signs = [["Kronfeld", 2, 2.55, "kronfeld"], ["Schönberg", 5.2, 1.55, "kronfeld"], ["Deutsch", 8, 1.55, "deutsch"], ["Freund", 10, 0.55, "deutsch"], ["Obernbreit", 12.8, 0.55, "deutsch"], ["Steiner", 15.5, 3.3, "deutsch"], ["Brody", 14.8, 1.55, "deutsch"], ["Rambam", 16.7, -0.45, "szymchowicz"], ["Szymchowicz", 22.8, 0.55, "szymchowicz"], ["Shtafinsky", 30.9, 0.4, "shtafinsky"], ["Soltanov", 34.8, 0.4, "shtafinsky"]]
+  const signs = [["Kronfeld", 2, 2.55, "kronfeld"], ["Schönberg", 5.2, 1.55, "kronfeld"], ["Deutsch", 8, 1.55, "deutsch"], ["Freund", 10, 0.55, "deutsch"], ["Obernbreit", 12.8, 0.55, "deutsch"], ["Steiner", 14.85, 3.3, "deutsch"], ["Brody", 14.8, 1.55, "deutsch"], ["Rambam", 16.7, -0.45, "szymchowicz"], ["Szymchowicz", 22.8, 0.55, "szymchowicz"], ["Shtafinsky", 30.9, 0.4, "shtafinsky"], ["Soltanov", 34.8, 0.4, "shtafinsky"]]
     .map(([t, x, y, b]) => `<text class="sign" data-b="${b}" x="${px(x) + CW / 2}" y="${py(y)}" text-anchor="middle">${t}</text>`).join("");
   canvas.style.width = W + "px";
   canvas.style.height = H + "px";

@@ -77,7 +77,7 @@
     ] },
     menahem: { b: "szymchowicz", name: "Menahem, 1922–2015", steps: [
       { a: "ger", z: 4.5, w: "Before 1922", h: "The town of the father", t: "His father's family lived in Góra Kalwaria, Ger in Yiddish, from at least the 1850s.", s: "gk-1859 gk-1902" },
-      { a: "wysz", z: 4.5, u: true, w: "1834–1862", h: "The Rambams before Łódź", t: "His mother's family very probably lived here. A young man named Josek Rambam came from the town of Nasielsk, married in 1834 and made wadding. Dawid, Menahem's grandfather, was his grandson.", s: "wysz-1834 wysz-1854 wysz-1862" },
+      { a: "wysz", z: 4.5, u: true, w: "1834–1862", h: "The Rambams before Łódź", t: "His mother's family very probably lived here. A young man named Josek Rambam came from the town of Nasielsk, married in 1834 and made wadding. Dawid, Menahem's grandfather, was his grandson. So was Yosef, the conductor.", s: "wysz-1834 wysz-1854 wysz-1862 lodz-1913" },
       { a: "lodz", z: 4.5, w: "1900", h: "The city of the mother", t: "Later the Rambams lived in Łódź. His mother, Cyrla-Brucha, was born there.", s: "pot-cyrla lodz-1907" },
       { a: "warsaw", z: 4.5, w: "28 May 1922", h: "Born in Warsaw", t: "The family lived at Nowolipki 49, apartment 15.", s: "grave-menahem pot-symcha" },
       { a: "makey", z: 24, u: true, w: "1939–1941", h: "East", t: "On 3 November 1939, two months into the German occupation, he escapes to the USSR. He works as a labourer and an electrician, studies at a mining workers' school in Makeyevka, and in October 1941 is drafted into the Soviet army.", s: "bio-menahem card-back" },

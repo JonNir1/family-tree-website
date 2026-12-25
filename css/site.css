@@ -292,7 +292,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* ---- questions, quiz, sources ---- */
 .asks { list-style: none; padding: 0; margin: 2rem 0 0; }
 .asks li { display: grid; gap: 0.4rem 3rem; padding: 1.7rem 0; border-top: 1px solid var(--line); }
-.asks h2 { font-size: 1.6rem; color: var(--branch); }
+.asks h2, .asks h3 { font-size: 1.6rem; color: var(--branch); }
+.done { margin-top: 4rem; }
 .asks p { margin: 0 0 0.6rem; max-width: 40rem; }
 .asks .help { font-weight: 500; }
 @media (min-width: 52rem) { .asks li { grid-template-columns: 20rem minmax(0, 1fr); } }
