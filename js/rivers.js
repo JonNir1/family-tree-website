@@ -40,6 +40,7 @@
     { on: "riva", y: 1941, t: "Riva's father works at a factory in Zaporizhzhia. Before the Germans arrive it is moved east with all its workers, and the family goes too.", s: "family", l: "riva.html" },
     { on: "riva", y: 1948, t: "Riva and Menahem, two teachers, get married on 4 December, somewhere in the USSR.", s: "family", l: "riva.html" },
     { on: "zeev", y: 1948, t: "On 20 December the Radnik reaches Haifa. Zeev and his mother are on board, and so are Esther's parents and brother.", s: "ship-kronfeld ship-deutsch", l: "zeev.html#ship" },
+    { on: "zeev", y: 1945, at: 1945.5, t: "In a village called Mali Gradac, Zdenko draws a man with a cigarette. He is with the partisans, and carries a pencil.", s: "drawings", l: "zeev.html#drawings" },
     { on: "zeev", y: 1971, t: "The Kronfelds become the Nirs. It is official: it is in the gazette.", s: "gazette-1971", l: "zeev.html" },
     { on: "menahem", y: 1960, t: "Menahem starts work as a physicist at the Hebrew University in Jerusalem.", s: "bio-menahem", l: "menahem.html#physics" },
     { on: "menahem", y: 1990, t: "In one day Menahem writes fifteen pages, one for each relative he could name.", s: "pot-symcha", l: "menahem.html" },

@@ -46,7 +46,7 @@
   ];
 
   const at = {
-    zagreb: [15.98, 45.81, "Zagreb"], coast: [14.57, 45.27, "Kraljevica"], rijeka: [14.42, 45.32, "Rijeka"], rab: [14.76, 44.76, "Rab"], banija: [16.28, 45.33, "Banija"],
+    zagreb: [15.98, 45.81, "Zagreb"], coast: [14.57, 45.27, "Kraljevica"], rijeka: [14.42, 45.32, "Rijeka"], rab: [14.76, 44.76, "Rab"], banija: [16.28, 45.33, "Banija"], gradac: [16.22, 45.27, "Mali Gradac"],
     budapest: [19.04, 47.5, "Budapest"], istanbul: [28.98, 41.02, "Istanbul"], aleppo: [37.16, 36.2, "Aleppo"], beirut: [35.5, 33.89, "Beirut"], rosh: [35.1, 33.09, "Rosh HaNikra"], atlit: [34.95, 32.69, "Atlit"], shaar: [35.11, 32.72, "Sha'ar HaAmakim"], haifa: [35.0, 32.8, "Haifa"], jerusalem: [35.21, 31.77, "Jerusalem"],
     ger: [21.24, 51.98, "Góra Kalwaria"], lodz: [19.46, 51.76, "Łódź"], warsaw: [21.01, 52.23, "Warsaw"],
     vienna: [16.37, 48.21, "Vienna"], wysz: [20.19, 52.39, "Wyszogród"], horod: [31.45, 49.29, "Horodyshche"],
@@ -71,6 +71,7 @@
       { a: "coast", z: 4.5, w: "1941–1942", h: "Escape to the coast", t: "He flees to the Croatian coast. In early November 1942 the Italians intern him in the camp at Kraljevica. His mother is on the same camp's list.", s: "zbl-zdenko romano yv-zdenko-1943 yv-ruza-1943" },
       { a: "rab", z: 3, w: "June 1943", h: "The island of Rab", t: "The prisoners are moved to a camp on the island.", s: "romano zbl-zdenko" },
       { a: "banija", z: 4.5, w: "9 September 1943", h: "With the partisans", t: "He joins the Rab Jewish Battalion, then units of the 7th Banija Division. Vlado Granski, the son of his cousin Stefa, joins on the same day. The pin marks the Banija region; we don't know exactly where he fought.", s: "romano zbl-zdenko" },
+      { a: "gradac", z: 3, w: "11 March 1945", h: "A portrait in Mali Gradac", t: "In this village in Banija he draws Josip Vitlin with a cigarette. A year earlier, in February 1944, he drew two people at Kestenova Gora, where the partisans had a hospital. We could not find that place on a map.", s: "drawings romano" },
       { a: "zagreb", z: 6, w: "1945", h: "Home, for a while", t: "His name is on the list of survivors who returned to Zagreb. He starts to study engineering.", s: "yv-zdenko-1945 zbl-zdenko" },
       { a: "rijeka", z: 4.5, w: "15 December 1948", h: "Aboard the Radnik", t: "The ship leaves the Rijeka area with 919 emigrants. Zdenko and his mother are on the list. So are Vlado and Stefa Granski, and Esther's parents and brother.", s: "radovanovic ship-kronfeld ship-deutsch" },
       { a: "haifa", z: 27, via: "14.22,45 14,44.4 15.3,43.4 17.2,42.2 18.75,40.7 19,39 20.6,37.2 22.4,35.9 24.5,34.4 27.5,34 31.5,33.2", w: "20 December 1948", h: "Five days at sea", t: "The Radnik reaches Haifa, and its passengers are sent on to Atlit. We drew the line through the sea, but the exact route is not known. Zeev studies at the Technion, becomes a doctor of engineering, and dies in Haifa in 1998.", s: "radovanovic ship-kronfeld zbl-zdenko" },

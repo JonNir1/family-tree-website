@@ -142,7 +142,7 @@
       <p>${p.text}</p>
       ${people("Parents", parents[id])}${people("Partner", partners[id])}${people("Children", children[id])}${(p.also || []).map(([l, i]) => people(l, [i])).join("")}
       ${p.src.length ? `<h3>Where this comes from</h3><ul>${p.src.map((s) => `<li>${F.link(s, F.esc(F.sources[s].title))}</li>`).join("")}</ul>` : ""}
-      ${p.page ? `<a class="btn" href="${p.page}">Read ${p.name.split(" ")[0]}'s story</a>` : ""}`;
+      ${p.page ? `<a class="btn" href="${p.page}">Read ${p.star ? p.name.split(" ")[0] + "'s" : "the"} story</a>` : ""}`;
     card.hidden = false;
     card.scrollTop = 0;
     sizeUp();
