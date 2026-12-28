@@ -177,6 +177,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .shot .marked { position: relative; }
 .mark { position: absolute; width: 8%; aspect-ratio: 0.84; transform: translate(-50%, -50%); border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 2px var(--branch); }
 .mark b { position: absolute; top: calc(100% + 3px); left: 50%; transform: translateX(-50%); background: var(--branch); color: #fff; font: 500 clamp(0.7rem, 1.4vw, 0.88rem)/1 var(--body); padding: 0.25em 0.55em; border-radius: 99px; }
+.mark.likely { border: 2.5px dashed #fff; box-shadow: none; filter: drop-shadow(0 0 1px rgb(0 0 0 / 0.7)); }
+.mark.likely b { background: #fff; color: var(--branch); outline: 1.5px dashed var(--branch); }
 .mark.side b { top: 58%; left: auto; right: calc(100% + 4px); transform: translateY(-50%); }
 .shot.small { max-width: 19rem; }
 .shot.medium { max-width: 27rem; }
