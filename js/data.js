@@ -208,11 +208,11 @@
   const people = {
     /* ---- Kronfeld ---- */
     leopold: { b: "kronfeld", x: 1.5, y: 3, name: "Leopold Kronfeld", alt: "Lavoslav in Croatian", dates: "of Sisak", text: "Zeev's grandfather. Lavoslav is simply the Croatian form of Leopold, and records use both. We don't know where he was born. The older Kronfelds of nearby Zagreb came from Rechnitz, now in Austria, so perhaps he did too.", src: ["yv-albert-pot", "jasenovac", "rechnitz-reg", "zagreb-reg"] },
-    olga: { b: "kronfeld", x: 2.5, y: 3, name: "Olga née Mozes", dates: "c. 1862 – 1941", text: "Zeev's grandmother. In 1907 she was probably living at Zrinjski square 16 in Zagreb: that is the address Paul gave for his mother Olga. An Olga Moses Kronfeld who died in Zagreb on 12 May 1941 and is buried at Mirogoj is very probably her.", src: ["yv-albert-pot", "ship-paul", "olga-grave", "mirogoj"] },
-    paul: { b: "kronfeld", x: -1, y: 4, sure: false, name: "Paul Kronfeld", dates: "b. 1887, Sisak", text: "Very probably Albert's younger brother: he too was born in Sisak to a mother named Olga. He reached New York on 3 December 1907, aged 20, and became an accountant in Pennsylvania. In 1942 he was still there.", src: ["ship-paul", "paul-1912", "paul-1921", "paul-1942"] },
-    hedwig: { b: "kronfeld", x: -2, y: 4, sure: false, name: "Hedwig née Benesic", dates: "b. 1879, Zagreb", text: "Paul's wife. A Hedwig Benesic is on the same page of the ship's list as Paul, but her line is crossed out, so she probably stayed behind. They married in Pennsylvania in February 1912.", src: ["ship-paul", "paul-1912", "hedwig-1927"] },
-    ella: { b: "kronfeld", x: -2, y: 5, sure: false, name: "Ella Cooper", alt: "née Kronfeld", dates: "1913 – 2005", text: "Daughter of Paul and Hedwig, born in Pittsburgh.", src: ["ella-ssa"] },
-    velma: { b: "kronfeld", x: -1, y: 5, sure: false, name: "Velma", alt: "née Kronfeld", dates: "1919 – 2009", text: "Daughter of Paul and Hedwig. We know her only from an online family tree.", src: ["paul-tree"] },
+    olga: { b: "kronfeld", x: 2.5, y: 3, name: "Olga née Mozes", dates: "c. 1862 – 1941", text: "Zeev's grandmother. In 1907 she was living at Zrinjski square 16 in Zagreb: that is the address her son Paul gave when he sailed to America. An Olga Moses Kronfeld who died in Zagreb on 12 May 1941 and is buried at Mirogoj is very probably her.", src: ["yv-albert-pot", "ship-paul", "olga-grave", "mirogoj"] },
+    paul: { b: "kronfeld", x: -1, y: 4, name: "Paul Kronfeld", dates: "b. 1887, Sisak", text: "Albert's younger brother, and Zeev's uncle. He reached New York on 3 December 1907, aged 20, and became an accountant in Pennsylvania. In 1942 he was still there.", src: ["family", "ship-paul", "paul-1912", "paul-1921", "paul-1942"] },
+    hedwig: { b: "kronfeld", x: -2, y: 4, name: "Hedwig née Benesic", dates: "b. 1879, Zagreb", text: "Paul's wife. A Hedwig Benesic is on the same page of the ship's list as Paul, but her line is crossed out, so she probably stayed behind. They married in Pennsylvania in February 1912.", src: ["ship-paul", "paul-1912", "hedwig-1927"] },
+    ella: { b: "kronfeld", x: -2, y: 5, name: "Ella Cooper", alt: "née Kronfeld", dates: "1913 – 2005", text: "Zeev's cousin, a daughter of Paul and Hedwig, born in Pittsburgh. Zeev and Esther may have met her in the USA.", src: ["ella-ssa", "family"] },
+    velma: { b: "kronfeld", x: -1, y: 5, name: "Velma", alt: "née Kronfeld", dates: "1919 – 2009", text: "Zeev's cousin, a daughter of Paul and Hedwig. Zeev and Esther met her when they were in the USA. Her dates come from an online family tree.", src: ["family", "paul-tree"] },
     gustav: { b: "kronfeld", x: 0, y: 4, sure: false, name: "Dr Gustav Kronfeld", alt: "also Jaroslav", dates: "b. 1889, Sisak", text: "Probably Albert's brother: his father was also Lavoslav, he was born in Sisak, and he was held in the Kraljevica camp together with Ruža and Zdenko. Lists give Rab, 1943, as the place and year of his death, but the records are unclear.", src: ["yv-gustav", "yv-gustav-2"] },
     elza: { b: "kronfeld", x: 1, y: 4, sure: false, name: "Elza Graner", alt: "née Kronfeld", dates: "c. 1892 – 1944", text: "Probably Albert's sister. Born in Sisak to a mother named Olga. Murdered at Auschwitz.", src: ["yv-elza"] },
     ernest: { b: "kronfeld", x: 2, y: 4, sure: false, name: "Ernest Kronfeld", dates: "b. 1891, Sisak", text: "Probably Albert's brother: his father was also Leopold, of Sisak. Sources disagree on whether he survived. One Croatian list says he did, Yad Vashem's list says he was murdered.", src: ["svob", "yv-ernest"] },
@@ -357,7 +357,7 @@
 
   /* parents -> children. dashed = likely, not proven */
   const unions = [
-    { p: ["leopold", "olga"], c: ["albert"], maybe: ["paul", "gustav", "elza", "ernest"] },
+    { p: ["leopold", "olga"], c: ["albert", "paul"], maybe: ["gustav", "elza", "ernest"] },
     { p: ["hedwig", "paul"], c: ["ella", "velma"] },
     { p: ["ernest"], c: ["aleksandar"] },
     { p: ["albert", "ruza"], c: ["zeev", "richard"] },
@@ -522,7 +522,7 @@
     r1907: {
       year: "1907", b: "kronfeld", src: "pictures/1907-ship-list-left", size: [1800, 1738], title: "Paul Kronfeld sails to America",
       ref: "Passenger list of the Kronprinzessin Cecilie, 3 December 1907, sheet 15, left page. US National Archives, microfilm T715, roll 1054, via the Internet Archive", url: "https://archive.org/details/passengercrewlis1054unit/page/n353/mode/1up", link: "See the page at the Internet Archive",
-      text: "Paul was very probably the younger brother of Zeev's father. He is the first name on the page.",
+      text: "Paul was the younger brother of Zeev's father. He is the first name on the page.",
       spots: [
         [18, 13.6, 75, 4, "Bremen, 26 November 1907", "The Kronprinzessin Cecilie leaves for New York."],
         [9, 26.6, 27.5, 2.9, "Kronfeld, Paul, 20", "Line 1. “M” is for male, and “S” is for single."],
@@ -593,7 +593,7 @@
     { b: "deutsch", t: "A family of builders gave us a physicist.", d: "Esther's brother Felix became a professor of physics and helped start the Talpiot programme.", s: ["zbl-feliks", "wiki-dothan"], l: "esther.html" },
     { b: "deutsch", t: "The rabbi was a tailor's son.", d: "Markus Steiner wrote his doctorate in Budapest, on the Book of Micah. His father Herman was a master tailor in Pressburg.", s: ["herman-1900", "markus-1895", "micah-1894"], l: "esther.html" },
     { b: "deutsch", t: "The rabbi's father had about 20 children.", d: "Herman Steiner of Pressburg was married twice. At least one great family tree is waiting there for someone brave.", s: ["tree-herman", "furche"], l: "esther.html#pressburg" },
-    { b: "kronfeld", t: "Zeev probably had an uncle in Pennsylvania.", d: "Paul Kronfeld of Sisak reached New York in December 1907. He promised the officials that he was not an anarchist.", s: ["ship-paul"], l: "zeev.html#paul" },
+    { b: "kronfeld", t: "Zeev had an uncle in Pennsylvania.", d: "Paul Kronfeld of Sisak reached New York in December 1907. He promised the officials that he was not an anarchist. Many years later Zeev and Esther met his daughter Velma.", s: ["ship-paul", "family"], l: "zeev.html#paul" },
     { b: "deutsch", t: "Esther's parents were probably second cousins.", d: "One came from Zagreb and the other from Bielsko, but both seem to go back to Israel Obernbreit, a scholar in Pressburg.", s: ["johanna-1873", "julio-1900", "markus-1895"], l: "esther.html#sisters" },
     { b: "deutsch", t: "One small town, both sides.", d: "Esther's grandfather Julio was born in Sisak in 1867. Zeev's father Albert was born there nineteen years later.", s: ["julio-1900", "yv-albert-pot"], l: "esther.html" },
     { b: "deutsch", t: "The groom needed a translator.", d: "Julio Deutsch married Laura in Hungary in 1900. He knew no Hungarian, so the registrar explained the text to him in German.", s: ["julio-1900"], l: "esther.html#sisters" },
@@ -629,7 +629,7 @@
     { q: "Who came to Haifa in 1948 on the same ship as Zeev?", o: ["Menahem and Riva", "Uncle Joe", "Esther's parents and brother", "The rabbi of Bielsko"], a: 2, why: "They all arrived on the Radnik on 20 December 1948. So did Vlado Granski and his mother.", s: ["ship-kronfeld", "ship-deutsch"], b: "kronfeld" },
     { q: "What did Menahem do at the Hebrew University?", o: ["He taught Russian", "He ran the library", "He taught history", "He was a physicist"], a: 3, why: "He started there in January 1960, in semiconductor physics.", s: ["bio-menahem"], b: "szymchowicz" },
     { q: "What was the rabbi's father, Herman Steiner?", o: ["A cantor", "A master tailor", "A bookseller", "A baker"], a: 1, why: "The Pressburg register says so when he died in 1900.", s: ["herman-1900"], b: "deutsch" },
-    { q: "Where did Paul Kronfeld of Sisak go in 1907?", o: ["America", "Palestine", "Argentina", "Vienna"], a: 0, why: "He sailed from Bremen to New York, and became an accountant in Pennsylvania. He was very probably Zeev's uncle.", s: ["ship-paul", "paul-1921"], b: "kronfeld" },
+    { q: "Where did Paul Kronfeld of Sisak go in 1907?", o: ["America", "Palestine", "Argentina", "Vienna"], a: 0, why: "He sailed from Bremen to New York, and became an accountant in Pennsylvania. He was Zeev's uncle.", s: ["ship-paul", "paul-1921", "family"], b: "kronfeld" },
     { q: "What did Menahem's relative Yosef Rambam do?", o: ["He was a painter", "He was a chess champion", "He was a conductor", "He was a pilot"], a: 2, why: "He conducted in Leipzig, and later taught singing in Rishon LeZion.", s: ["lodz-1931", "zemereshet"], b: "szymchowicz" },
     { q: "In 1943 Riva's uncle Izrail won a medal. What for?", o: ["Repairing a bridge", "Keeping the dispatches moving under fire", "Photographing the front", "Feeding a battalion"], a: 1, why: "He was in charge of a signals battalion's message collection point, near the Dnieper.", s: ["izrail-1943"], b: "shtafinsky" },
     { q: "How far back does the oldest Shtafinsky census page go?", o: ["1897", "1858", "1835", "1917"], a: 2, why: "26 April 1835, family no. 96: Evel, Sura and their children.", s: ["rec-1835"], b: "shtafinsky" },

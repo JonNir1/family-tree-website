@@ -29,7 +29,7 @@
     { on: "steiner", y: 1865, t: "Marcus, a tailor's son, is born in Pressburg. He will be the chief rabbi of Bielsko, and Esther's grandfather.", s: "markus-1865 herman-1900", l: "esther.html#pressburg" },
     { on: "deutsch", y: 1900, t: "Julio Deutsch, a timber man from Sisak, marries Laura Freund in Hungary. They will be Esther's grandparents.", s: "julio-1900", l: "esther.html#sisters" },
     { on: "rambam", y: 1862, t: "A teacher in Wyszogród registers his son Dawid, three years late. He is very probably Menahem's grandfather.", s: "wysz-1862", l: "menahem.html#rambam" },
-    { on: "kronfeld", y: 1907, at: 1905, t: "Paul Kronfeld, 20, sails from Bremen to New York. He is very probably Zeev's uncle.", s: "ship-paul", l: "zeev.html#paul" },
+    { on: "kronfeld", y: 1907, at: 1905, t: "Paul Kronfeld, 20, sails from Bremen to New York. He is Zeev's uncle.", s: "ship-paul family", l: "zeev.html#paul" },
     { on: "steiner", y: 1896, t: "Markus Steiner becomes chief rabbi of Bielsko.", s: "wiki-steiner-pl", l: "esther.html" },
     { on: "kronfeld", y: 1886, at: 1889, t: "Albert Kronfeld is born in Sisak. He will be Zeev's father.", s: "yv-albert-pot", l: "zeev.html" },
     { on: "soltanov", y: 1917, t: "The town census finds nine people at the Soltanovs'. Nison sells flour.", s: "rec-1917", l: "records.html#r1917" },
